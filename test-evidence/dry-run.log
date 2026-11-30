@@ -1,0 +1,12 @@
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+[price] source failed: Hermes v2 HTTP 401
+[price] source failed: Hermes v1 HTTP 401
+[price] source failed: Jupiter HTTP 404
+strike: 70.95 from coingecko-fallback | name: Will SOL be above $70.95 at 12:38 UTC? | marketId: 38266293559557
+marketPda: CAsgZyQQUeFqCeizxo534s5C5r7zzKU1woM6u1YgNsJw
+yesMint: FCeyTVQ3T7rp6m2pbhKHKEi1DHqfWu6C5LWW1ngKLEtW
+noMint: Gt8eKes1BxmiD3uzHjU6PLe4PjQ57CuwkaDEaYUQ1BmD
+marketVault: Bh8cYfSN4Frm5mypectiFwof7UvTutV5YzjiJoRdJN4i
+initializeMarket ix built: program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y keys: 12 data bytes: 68
+DRY-RUN PASS: transaction serializes, bytes: 601
+NOTE: not sent — wallet has 0 devnet SOL (pm-AMM faucet SOL reserve empty; see BRIEF.md).
