@@ -1,0 +1,68 @@
+
+> sol-15min-up-down@0.1.0 test:devnet
+> node keeper/test-cycle.cjs
+
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+[price] source failed: Hermes v2 HTTP 401
+[price] source failed: Hermes v1 HTTP 401
+[price] source failed: Jupiter HTTP 404
+[2026-11-30T13:05:26.815Z] pyth-price {"source":"coingecko-fallback","price":71.28,"publishTime":1796043926,"ageSec":0}
+[2026-11-30T13:05:26.942Z] keeper-wallet {"pubkey":"F67P3RLLHWEbSDRUx61dTzFWe7NZLA1cdzyqB2jmtvTT"}
+[2026-11-30T13:05:27.754Z] sol-balance-before-lamports {"lamports":25000000}
+[price] source failed: Hermes v2 HTTP 401
+[price] source failed: Hermes v1 HTTP 401
+[price] source failed: Jupiter HTTP 404
+[2026-11-30T13:05:28.534Z] Creating market: "Will SOL be above $71.28 at 13:10 UTC?" duration=300s seed=10 mUSDC strike from coingecko-fallback price=71.28 publish_age=0s
+TEST CYCLE FAILED: SendTransactionError: Simulation failed. 
+Message: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x177c. 
+Logs: 
+[
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 202 of 1368679 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+  "Program 11111111111111111111111111111111 invoke [2]",
+  "Program 11111111111111111111111111111111 success",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1361830 compute units",
+  "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+  "Program log: AnchorError thrown in programs/pm_amm/src/instructions/initialize_market.rs:117. Error Code: InvalidDuration. Error Number: 6012. Error Message: Invalid duration.",
+  "Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y consumed 41604 of 1399850 compute units",
+  "Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y failed: custom program error: 0x177c"
+]. 
+Catch the `SendTransactionError` and call `getLogs()` on it for full details.
+    at Connection.sendEncodedTransaction (/home/hatch/workspace/hackathons/solana-perps/node_modules/@solana/web3.js/lib/index.cjs.js:8405:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async Connection.sendRawTransaction (/home/hatch/workspace/hackathons/solana-perps/node_modules/@solana/web3.js/lib/index.cjs.js:8370:20)
+    at async sendAndConfirmRawTransaction (/home/hatch/workspace/hackathons/solana-perps/node_modules/@anchor-lang/core/dist/cjs/provider.js:276:31)
+    at async AnchorProvider.sendAndConfirm (/home/hatch/workspace/hackathons/solana-perps/node_modules/@anchor-lang/core/dist/cjs/provider.js:100:20)
+    at async Object.createMarket (/home/hatch/workspace/hackathons/solana-perps/node_modules/@pm-amm/sdk/dist/index.cjs:6570:25)
+    at async Object.createMarket (/home/hatch/workspace/hackathons/solana-perps/keeper/keeper.cjs:109:46)
+    at async main (/home/hatch/workspace/hackathons/solana-perps/keeper/test-cycle.cjs:52:15) {
+  signature: '',
+  transactionMessage: 'Transaction simulation failed: Error processing Instruction 1: custom program error: 0x177c',
+  transactionLogs: [
+    'Program ComputeBudget111111111111111111111111111111 invoke [1]',
+    'Program ComputeBudget111111111111111111111111111111 success',
+    'Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y invoke [1]',
+    'Program log: Instruction: InitializeMarket',
+    'Program 11111111111111111111111111111111 invoke [2]',
+    'Program 11111111111111111111111111111111 success',
+    'Program 11111111111111111111111111111111 invoke [2]',
+    'Program 11111111111111111111111111111111 success',
+    'Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]',
+    'Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 202 of 1378339 compute units',
+    'Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success',
+    'Program 11111111111111111111111111111111 invoke [2]',
+    'Program 11111111111111111111111111111111 success',
+    'Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]',
+    'Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 202 of 1368679 compute units',
+    'Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success',
+    'Program 11111111111111111111111111111111 invoke [2]',
+    'Program 11111111111111111111111111111111 success',
+    'Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]',
+    'Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1361830 compute units',
+    'Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success',
+    'Program log: AnchorError thrown in programs/pm_amm/src/instructions/initialize_market.rs:117. Error Code: InvalidDuration. Error Number: 6012. Error Message: Invalid duration.',
+    'Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y consumed 41604 of 1399850 compute units',
+    'Program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y failed: custom program error: 0x177c'
+  ]
+}
