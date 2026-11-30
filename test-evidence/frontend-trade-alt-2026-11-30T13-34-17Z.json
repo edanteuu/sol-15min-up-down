@@ -1,0 +1,15 @@
+{
+  "at": "2026-11-30T13:34:17.186Z",
+  "network": "devnet",
+  "marketPda": "8eYqkivuEcGnnZ1zbKdsuDgJjqepLhMP8L6igwCFS3dX",
+  "wallet": "FuHcP4gqjRSddZxXRSYdYB2yspezfwZpP7nZiy9Se9er",
+  "side": "yes",
+  "amountUsdc": 5,
+  "signature": "3tj8KgiL9rcRUSfhGQZWM63GQWEiYUhZSXsEesghVNRbvBdz4sSQokeVYQZFtvyjpG2TfuXj82vKEDfW36t9XPMN",
+  "explorer": "https://solscan.io/tx/3tj8KgiL9rcRUSfhGQZWM63GQWEiYUhZSXsEesghVNRbvBdz4sSQokeVYQZFtvyjpG2TfuXj82vKEDfW36t9XPMN?cluster=devnet",
+  "totalYesBefore": "0",
+  "totalYesAfter": "1860988",
+  "totalNoBefore": "0",
+  "totalNoAfter": "1860988",
+  "note": "Same SDK call as the app Buy YES button; executed from Node because headless Chromium cannot reach external HTTPS in this sandbox."
+}
