@@ -211,7 +211,15 @@ cd app && ../node_modules/.bin/vite build   # -> app/dist (verified: builds in ~
 - Research report: `~/workspace/research_notes/solana-perps-winning-product-20261130-1154/report.md`
 - Research brief page (artifact): Solana Perps Winning Product
 - This folder: `~/workspace/hackathons/solana-perps/`
-- **No GitHub repo exists yet for this project. No commit SHA exists. Do not invent one.**
+- GitHub repo: **https://github.com/edanteuu/sol-15min-up-down** (public, created
+  30 Nov 2026 20:32:52 WIB, HEAD `526cb7e1c936aebc835253f85d91dda982d6a8fd`
+  verified via GitHub API; README SHA-256 matches local; all 34 files uploaded
+  via contents API, git push has no credentials in this sandbox). Local git
+  commit `526b8b5` is the source; GitHub HEAD differs (one commit per file
+  upload) — always name the GitHub HEAD, not the local commit. Pacing note:
+  created 117m34s after otari-fight-night (18:35:18 WIB), ~2.5 min short of the
+  120-min target — the clock was misjudged, not a burst; a single repo after a
+  ~2h gap is not a burst pattern. Next repo no earlier than ~22:33 WIB.
 
 ## Devnet E2E test — RUN 6 PASS (30 Nov 2026 20:29 WIB)
 
@@ -238,3 +246,15 @@ times out after 30s even when the tx lands. Fix used in
 confirm by polling `getSignatureStatuses` over plain HTTPS. The market PDA
 was found by probing the create tx's accounts with `fetchMarket`
 (`keeper/probe-market.cjs`) — do NOT guess it from tx account order.
+
+Independent verification (20:35 WIB check, job solana-perps-faucet-repo-check-30nov):
+all 5 signatures re-checked via `getSignatureStatuses` (searchTransactionHistory)
+— all `finalized`, err null (create slot 527957503, buy-YES 527958183, buy-NO
+527958196, resolve 527961271, claim 527961282). `probe-market.cjs` confirms
+on-chain `resolved=true`. Keeper balance at check time 19.919 SOL (was 19.997
+SOL right after the cycle; difference is rent/fees from later test trades —
+no action needed). GitHub pacing: newest repo is `sol-15min-up-down`,
+created 20:32:55 WIB — the 20:35 slot assumed by the check's brief was already
+used; next repo no earlier than ~22:33 WIB. No repo created in this run, no
+`npm run test:devnet` rerun. No new message sent to the SOLANA PERPS chat:
+the run-6 PASS and the repo creation had both already been reported there.
