@@ -1,0 +1,19 @@
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+[price] source failed: Hermes v2 HTTP 401
+[price] source failed: Hermes v1 HTTP 401
+[price] source failed: Jupiter HTTP 404
+[2026-11-30T12:18:42.636Z] pyth-price {"source":"coingecko-fallback","price":71.03,"publishTime":1796041122,"ageSec":0}
+[2026-11-30T12:18:42.723Z] keeper-wallet {"pubkey":"F67P3RLLHWEbSDRUx61dTzFWe7NZLA1cdzyqB2jmtvTT"}
+[2026-11-30T12:18:43.453Z] sol-balance-before-lamports {"lamports":0}
+[2026-11-30T12:18:45.021Z] Faucet response (attempt 1): 429 {"error":"This wallet already used the faucet — try again in 60 min"}
+[2026-11-30T12:18:45.022Z] Faucet rate-limited (1 claim/wallet/hour) — waiting 60s before retry
+[2026-11-30T12:19:45.965Z] Faucet response (attempt 2): 429 {"error":"This wallet already used the faucet — try again in 59 min"}
+[2026-11-30T12:19:45.965Z] Faucet rate-limited (1 claim/wallet/hour) — waiting 60s before retry
+[2026-11-30T12:20:46.570Z] Faucet response (attempt 3): 429 {"error":"This wallet already used the faucet — try again in 58 min"}
+[2026-11-30T12:20:46.570Z] Faucet rate-limited (1 claim/wallet/hour) — waiting 60s before retry
+[2026-11-30T12:21:46.572Z] faucet-claim {"note":"faucet call failed, see keeper log"}
+[2026-11-30T12:22:02.024Z] sol-balance-after-faucet-lamports {"lamports":0}
+[2026-11-30T12:22:02.064Z] devnet-airdrop-request {"error":"410 Gone:  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 410, \"message\":\"The RPC faucet is closed on this cluster. Request test SOL at https://faucet.solana.com\"}, \"id\": \"39b4db52-7216-49b3-aa58-e19fdf838fa3\" } \r\n"}
+TEST CYCLE FAILED: Error: Still no devnet SOL after faucet+airdrop (balance 0 lamports) — faucets may be rate-limited; retry later or fund this devnet-only wallet from another devnet wallet
+    at main (/home/hatch/workspace/hackathons/solana-perps/keeper/test-cycle.cjs:45:44)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
