@@ -1,0 +1,152 @@
+{
+  "startedAt": "2026-11-30T13:16:52.376Z",
+  "network": "devnet",
+  "marketPda": "8nL6W9X1rCnF3QGW2otJU9Rxt7ABoo1W3pcBXwB7ho5N",
+  "steps": [
+    {
+      "name": "keeper-wallet",
+      "at": "2026-11-30T13:16:52.486Z",
+      "pubkey": "F67P3RLLHWEbSDRUx61dTzFWe7NZLA1cdzyqB2jmtvTT"
+    },
+    {
+      "name": "sol-balance-before-lamports",
+      "at": "2026-11-30T13:16:53.214Z",
+      "lamports": 19997200475
+    },
+    {
+      "name": "confirm-patch",
+      "at": "2026-11-30T13:16:53.214Z",
+      "method": "getSignatureStatuses HTTP polling (websocket broken in sandbox)"
+    },
+    {
+      "name": [
+        87,
+        105,
+        108,
+        108,
+        32,
+        83,
+        79,
+        76,
+        32,
+        98,
+        101,
+        32,
+        97,
+        98,
+        111,
+        118,
+        101,
+        32,
+        36,
+        55,
+        49,
+        46,
+        50,
+        55,
+        32,
+        97,
+        116,
+        32,
+        49,
+        51,
+        58,
+        50,
+        57,
+        32,
+        85,
+        84,
+        67,
+        63,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "at": "2026-11-30T13:16:53.347Z",
+      "endTs": 1796045349,
+      "resolved": false,
+      "reserveYes": "2814749758263652044683",
+      "reserveNo": "2814749767106560324318"
+    },
+    {
+      "name": "trade-buy-yes-5musdc",
+      "at": "2026-11-30T13:16:56.718Z",
+      "signature": "4WtkbwPjfY2pwCCg47uxtKg3fbxnntRNqrjgxDChictr9enMFMYjyunrjjfngCoje1BxkjtjEpEEF5APcpB61jUn",
+      "explorer": "https://solscan.io/tx/4WtkbwPjfY2pwCCg47uxtKg3fbxnntRNqrjgxDChictr9enMFMYjyunrjjfngCoje1BxkjtjEpEEF5APcpB61jUn?cluster=devnet"
+    },
+    {
+      "name": "trade-buy-no-2musdc",
+      "at": "2026-11-30T13:16:59.977Z",
+      "signature": "2Ptf1WP15MCHB1aGQNr8ShA3SjHR6tFkEPMbr3TJ6WDYVj5HyAn6WKmJsj8zDfa97TbZ45SvbTXrhNuo729KC2ST",
+      "explorer": "https://solscan.io/tx/2Ptf1WP15MCHB1aGQNr8ShA3SjHR6tFkEPMbr3TJ6WDYVj5HyAn6WKmJsj8zDfa97TbZ45SvbTXrhNuo729KC2ST?cluster=devnet"
+    },
+    {
+      "name": "market-mid-state",
+      "at": "2026-11-30T13:17:00.105Z",
+      "endTs": 1796045349,
+      "resolved": false,
+      "winningSide": 0,
+      "reserveYes": "2069458791339206289067",
+      "reserveNo": "3069429442056746229245",
+      "totalYesDistributed": "975220",
+      "totalNoDistributed": "992675"
+    },
+    {
+      "name": "resolve",
+      "at": "2026-11-30T13:29:19.929Z",
+      "marketPda": "8nL6W9X1rCnF3QGW2otJU9Rxt7ABoo1W3pcBXwB7ho5N",
+      "strike": 71.27,
+      "resolvePrice": 71.28,
+      "resolveSource": "coingecko-fallback",
+      "resolvePublishTime": 1796045357,
+      "resolveAgeSec": 0,
+      "outcome": "yes",
+      "resolveSignature": "3HtX2xVYaeHviDeHc7ws4XmDBFS6iBGEcfhHhov59qUNsA8XWQQfzUuXDXzmV3sxMZ85kLpgL4yLJXF5A8UwZn1z",
+      "resolvedAt": "2026-11-30T13:29:19.891Z"
+    },
+    {
+      "name": "claim-winnings",
+      "at": "2026-11-30T13:29:22.454Z",
+      "signature": "1W3HaZGFiQnmHanBwaaioK7bHNApE5oMKENBCtQTfPd7rXakLiGZCPfsFJwPJHicwXVzpZ8EpZQNsMArYwTggfw"
+    },
+    {
+      "name": "market-final-state",
+      "at": "2026-11-30T13:29:22.499Z",
+      "resolved": true,
+      "winningSide": 1,
+      "reserveYes": "0",
+      "reserveNo": "0"
+    },
+    {
+      "name": "sol-balance-after-lamports",
+      "at": "2026-11-30T13:29:22.541Z",
+      "lamports": 19997180475
+    }
+  ],
+  "finishedAt": "2026-11-30T13:29:22.541Z",
+  "outcome": "yes",
+  "result": "PASS"
+}
