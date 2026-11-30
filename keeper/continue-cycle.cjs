@@ -14,6 +14,13 @@ const keeper = require('./keeper.cjs');
 const { getSolPrice } = require('./pyth.cjs');
 
 function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }
+// Anchor-decoded market names come back as byte arrays (number[]) — decode
+// to a string before writing any record, or the frontend shows a raw byte
+// list (run-6 bug, 30 Nov 2026: Past tab showed "87105108...").
+function decodeName(name) {
+  if (Array.isArray(name)) return Buffer.from(name.filter((b) => b !== 0)).toString('utf8');
+  return String(name ?? '');
+}
 function log(...a) { console.log(`[${new Date().toISOString()}]`, ...a); }
 
 async function main() {
@@ -73,13 +80,13 @@ async function main() {
   const m0 = await client.fetchMarket(marketPda);
   if (!m0) throw new Error('Market not found on chain: ' + marketPdaStr);
   step('market-verify', {
-    name: m0.name, endTs: Number(m0.endTs), resolved: m0.resolved,
+    name: decodeName(m0.name), endTs: Number(m0.endTs), resolved: m0.resolved,
     reserveYes: m0.reserveYes.toString(), reserveNo: m0.reserveNo.toString(),
   });
   // Record it so keeper resolve mode / frontend can find it.
   const rec = {
     marketPda: marketPdaStr, createSignature: '2ZE4VuMvdzBMPf5cAo8f8MSuuLDN1yQmynHhm9VKkHhoXbUjtEAi8bQMkJieuDfbfkMaXxQSc6cmaRMJqTfWGNS5',
-    name: m0.name, strike: 71.27, strikeSource: 'coingecko-fallback', strikePrice: 71.27,
+    name: decodeName(m0.name), strike: 71.27, strikeSource: 'coingecko-fallback', strikePrice: 71.27,
     durationSecs: 900, seedUsdc: 10, createdAt: '2026-11-30T13:14:09Z',
     endTs: Number(m0.endTs), endUtc: new Date(Number(m0.endTs) * 1000).toISOString(),
     status: 'live', outcome: null, resolvePrice: null, resolveSignature: null,
