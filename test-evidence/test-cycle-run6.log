@@ -1,0 +1,85 @@
+
+> sol-15min-up-down@0.1.0 test:devnet
+> node keeper/test-cycle.cjs
+
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+[price] source failed: Hermes v2 HTTP 401
+[price] source failed: Hermes v1 HTTP 401
+[price] source failed: Jupiter HTTP 404
+[2026-11-30T13:14:07.914Z] pyth-price {"source":"coingecko-fallback","price":71.27,"publishTime":1796044447,"ageSec":0}
+[2026-11-30T13:14:08.019Z] keeper-wallet {"pubkey":"F67P3RLLHWEbSDRUx61dTzFWe7NZLA1cdzyqB2jmtvTT"}
+[2026-11-30T13:14:08.308Z] sol-balance-before-lamports {"lamports":20025000000}
+[price] source failed: Hermes v2 HTTP 401
+[price] source failed: Hermes v1 HTTP 401
+[price] source failed: Jupiter HTTP 404
+[2026-11-30T13:14:09.107Z] Creating market: "Will SOL be above $71.27 at 13:29 UTC?" duration=900s seed=10 mUSDC strike from coingecko-fallback price=71.27 publish_age=0s
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+ws error: write EPROTO 40BDEF4AA5730000:error:0A00010B:SSL routines:tls_validate_record_header:wrong version number:../deps/openssl/openssl/ssl/record/methods/tlsany_meth.c:77:
+
+TEST CYCLE FAILED: TransactionExpiredTimeoutError: Transaction was not confirmed in 30.00 seconds. It is unknown if it succeeded or failed. Check signature 2ZE4VuMvdzBMPf5cAo8f8MSuuLDN1yQmynHhm9VKkHhoXbUjtEAi8bQMkJieuDfbfkMaXxQSc6cmaRMJqTfWGNS5 using the Solana Explorer or CLI tools.
+    at Connection.confirmTransactionUsingLegacyTimeoutStrategy (/home/hatch/workspace/hackathons/solana-perps/node_modules/@solana/web3.js/lib/index.cjs.js:7067:15)
+    at async Connection.confirmTransaction (/home/hatch/workspace/hackathons/solana-perps/node_modules/@solana/web3.js/lib/index.cjs.js:6720:14)
+    at async sendAndConfirmRawTransaction (/home/hatch/workspace/hackathons/solana-perps/node_modules/@anchor-lang/core/dist/cjs/provider.js:287:27)
+    at async AnchorProvider.sendAndConfirm (/home/hatch/workspace/hackathons/solana-perps/node_modules/@anchor-lang/core/dist/cjs/provider.js:100:20)
+    at async Object.createMarket (/home/hatch/workspace/hackathons/solana-perps/node_modules/@pm-amm/sdk/dist/index.cjs:6570:25)
+    at async Object.createMarket (/home/hatch/workspace/hackathons/solana-perps/keeper/keeper.cjs:109:46)
+    at async main (/home/hatch/workspace/hackathons/solana-perps/keeper/test-cycle.cjs:56:15) {
+  signature: '2ZE4VuMvdzBMPf5cAo8f8MSuuLDN1yQmynHhm9VKkHhoXbUjtEAi8bQMkJieuDfbfkMaXxQSc6cmaRMJqTfWGNS5'
+}
