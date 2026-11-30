@@ -1,8 +1,7 @@
 # SOL 15-Minute Up/Down — submission draft (Solana Perps & Prediction Markets)
 
-> DRAFT — 30 Nov 2026 20:07 WIB. Do NOT submit as-is: repo URL, live demo URL, and
-> devnet test signatures are still TBD (test blocked on ~0.007 SOL shortfall;
-> repo slot opens ~20:35 WIB). Fill those in only from verified results.
+> DRAFT — 30 Nov 2026 20:07 WIB, updated 20:36 WIB. Do NOT submit as-is: live demo URL and
+> pitch video are still TBD. Repo URL and devnet test signatures are now filled in from verified results.
 
 ## Product (one line)
 A new SOL price market every 15 minutes — "Will SOL be above $X at HH:MM UTC?" —
@@ -54,7 +53,7 @@ professional perps traders.
   settlement log so every resolution is re-checkable.
 
 ## Links (fill in only after verification)
-- GitHub repo: TBD (create after 20:35 WIB pacing slot, verify commit via API)
+- GitHub repo: https://github.com/edanteuu/sol-15min-up-down (public, main, HEAD `526cb7e1c936aebc835253f85d91dda982d6a8fd` — verified via GitHub API 30 Nov 2026 ~20:35 WIB; README SHA-256 matches local)
 - Live demo (devnet): TBD
 - Pitch video (≤3 min): TBD
-- Devnet test signatures: TBD (test-cycle run logs in test-evidence/)
+- Devnet test signatures (run 6 PASS, 30 Nov 2026 20:29 WIB): create `2ZE4VuMvdzBMPf5cAo8f8MSuuLDN1yQmynHhm9VKkHhoXbUjtEAi8bQMkJieuDfbfkMaXxQSc6cmaRMJqTfWGNS5`, buy YES `4WtkbwPjfY2pwCCg47uxtKg3fbxnntRNqrjgxDChictr9enMFMYjyunrjjfngCoje1BxkjtjEpEEF5APcpB61jUn`, buy NO `2Ptf1WP15MCHB1aGQNr8ShA3SjHR6tFkEPMbr3TJ6WDYVj5HyAn6WKmJsj8zDfa97TbZ45SvbTXrhNuo729KC2ST`, resolve YES `3HtX2xVYaeHviDeHc7ws4XmDBFS6iBGEcfhHhov59qUNsA8XWQQfzUuXDXzmV3sxMZ85kLpgL4yLJXF5A8UwZn1z`, claim `1W3HaZGFiQnmHanBwaaioK7bHNApE5oMKENBCtQTfPd7rXakLiGZCPfsFJwPJHicwXVzpZ8EpZQNsMArYwTggfw` — evidence in test-evidence/test-cycle-run6-continue-2026-11-30T13-29-22Z.json
