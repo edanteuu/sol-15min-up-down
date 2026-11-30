@@ -1,0 +1,35 @@
+{
+  "name": "sol-15min-up-down",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SOL 15-Minute Up/Down prediction market on pm-AMM (devnet)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "keeper:once": "node keeper/keeper.cjs once",
+    "keeper:cycle": "node keeper/keeper.cjs cycle",
+    "test:devnet": "node keeper/test-cycle.cjs"
+  },
+  "dependencies": {
+    "@anchor-lang/core": "^1.2.2",
+    "@pm-amm/sdk": "^0.2.0",
+    "@solana/spl-token": "^0.4.15",
+    "@solana/wallet-adapter-base": "^0.9.28",
+    "@solana/wallet-adapter-phantom": "^0.9.30",
+    "@solana/wallet-adapter-react": "^0.15.40",
+    "@solana/wallet-adapter-react-ui": "^0.9.40",
+    "@solana/wallet-adapter-solflare": "^0.6.34",
+    "@solana/web3.js": "^1.99.0",
+    "bs58": "^6.0.0",
+    "buffer": "^6.0.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
