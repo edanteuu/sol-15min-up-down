@@ -1,0 +1,176 @@
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+[2026-11-30T13:16:52.486Z] keeper-wallet {"pubkey":"F67P3RLLHWEbSDRUx61dTzFWe7NZLA1cdzyqB2jmtvTT"}
+[2026-11-30T13:16:53.214Z] sol-balance-before-lamports {"lamports":19997200475}
+[2026-11-30T13:16:53.214Z] confirm-patch {"method":"getSignatureStatuses HTTP polling (websocket broken in sandbox)"}
+[2026-11-30T13:16:53.347Z] market-verify {"name":[87,105,108,108,32,83,79,76,32,98,101,32,97,98,111,118,101,32,36,55,49,46,50,55,32,97,116,32,49,51,58,50,57,32,85,84,67,63,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"endTs":1796045349,"resolved":false,"reserveYes":"2814749758263652044683","reserveNo":"2814749767106560324318"}
+[2026-11-30T13:16:54.319Z] sent, polling (HTTP) for confirmation: 4WtkbwPjfY2pwCCg47uxtKg3fbxnntRNqrjgxDChictr9enMFMYjyunrjjfngCoje1BxkjtjEpEEF5APcpB61jUn
+[2026-11-30T13:16:56.718Z] trade-buy-yes-5musdc {"signature":"4WtkbwPjfY2pwCCg47uxtKg3fbxnntRNqrjgxDChictr9enMFMYjyunrjjfngCoje1BxkjtjEpEEF5APcpB61jUn","explorer":"https://solscan.io/tx/4WtkbwPjfY2pwCCg47uxtKg3fbxnntRNqrjgxDChictr9enMFMYjyunrjjfngCoje1BxkjtjEpEEF5APcpB61jUn?cluster=devnet"}
+[2026-11-30T13:16:57.659Z] sent, polling (HTTP) for confirmation: 2Ptf1WP15MCHB1aGQNr8ShA3SjHR6tFkEPMbr3TJ6WDYVj5HyAn6WKmJsj8zDfa97TbZ45SvbTXrhNuo729KC2ST
+[2026-11-30T13:16:59.977Z] trade-buy-no-2musdc {"signature":"2Ptf1WP15MCHB1aGQNr8ShA3SjHR6tFkEPMbr3TJ6WDYVj5HyAn6WKmJsj8zDfa97TbZ45SvbTXrhNuo729KC2ST","explorer":"https://solscan.io/tx/2Ptf1WP15MCHB1aGQNr8ShA3SjHR6tFkEPMbr3TJ6WDYVj5HyAn6WKmJsj8zDfa97TbZ45SvbTXrhNuo729KC2ST?cluster=devnet"}
+[2026-11-30T13:17:00.105Z] market-mid-state {"endTs":1796045349,"resolved":false,"winningSide":0,"reserveYes":"2069458791339206289067","reserveNo":"3069429442056746229245","totalYesDistributed":"975220","totalNoDistributed":"992675"}
+[2026-11-30T13:17:00.105Z] Waiting 734s for expiry...
+[price] source failed: Hermes v2 HTTP 401
+[price] source failed: Hermes v1 HTTP 401
+[price] source failed: Jupiter HTTP 404
+[2026-11-30T13:29:17.588Z] Resolving 8nL6W9X1rCnF3QGW2otJU9Rxt7ABoo1W3pcBXwB7ho5N: strike=$71.27 close=$71.28 (coingecko-fallback, publish 1796045357, age 0s) -> YES
+[2026-11-30T13:29:17.693Z] sent, polling (HTTP) for confirmation: 3HtX2xVYaeHviDeHc7ws4XmDBFS6iBGEcfhHhov59qUNsA8XWQQfzUuXDXzmV3sxMZ85kLpgL4yLJXF5A8UwZn1z
+[2026-11-30T13:29:19.929Z] Resolved: yes sig: 3HtX2xVYaeHviDeHc7ws4XmDBFS6iBGEcfhHhov59qUNsA8XWQQfzUuXDXzmV3sxMZ85kLpgL4yLJXF5A8UwZn1z
+[2026-11-30T13:29:19.929Z] resolve {"marketPda":"8nL6W9X1rCnF3QGW2otJU9Rxt7ABoo1W3pcBXwB7ho5N","strike":71.27,"resolvePrice":71.28,"resolveSource":"coingecko-fallback","resolvePublishTime":1796045357,"resolveAgeSec":0,"outcome":"yes","resolveSignature":"3HtX2xVYaeHviDeHc7ws4XmDBFS6iBGEcfhHhov59qUNsA8XWQQfzUuXDXzmV3sxMZ85kLpgL4yLJXF5A8UwZn1z","resolvedAt":"2026-11-30T13:29:19.891Z"}
+[2026-11-30T13:29:20.261Z] sent, polling (HTTP) for confirmation: 1W3HaZGFiQnmHanBwaaioK7bHNApE5oMKENBCtQTfPd7rXakLiGZCPfsFJwPJHicwXVzpZ8EpZQNsMArYwTggfw
+[2026-11-30T13:29:22.453Z] Claimed winnings, sig: 1W3HaZGFiQnmHanBwaaioK7bHNApE5oMKENBCtQTfPd7rXakLiGZCPfsFJwPJHicwXVzpZ8EpZQNsMArYwTggfw
+[2026-11-30T13:29:22.454Z] claim-winnings {"signature":"1W3HaZGFiQnmHanBwaaioK7bHNApE5oMKENBCtQTfPd7rXakLiGZCPfsFJwPJHicwXVzpZ8EpZQNsMArYwTggfw"}
+[2026-11-30T13:29:22.499Z] market-final-state {"resolved":true,"winningSide":1,"reserveYes":"0","reserveNo":"0"}
+[2026-11-30T13:29:22.541Z] sol-balance-after-lamports {"lamports":19997180475}
+[2026-11-30T13:29:22.552Z] EVIDENCE WRITTEN: /home/hatch/workspace/hackathons/solana-perps/test-evidence/test-cycle-run6-continue-2026-11-30T13-29-22Z.json
+{
+  "startedAt": "2026-11-30T13:16:52.376Z",
+  "network": "devnet",
+  "marketPda": "8nL6W9X1rCnF3QGW2otJU9Rxt7ABoo1W3pcBXwB7ho5N",
+  "steps": [
+    {
+      "name": "keeper-wallet",
+      "at": "2026-11-30T13:16:52.486Z",
+      "pubkey": "F67P3RLLHWEbSDRUx61dTzFWe7NZLA1cdzyqB2jmtvTT"
+    },
+    {
+      "name": "sol-balance-before-lamports",
+      "at": "2026-11-30T13:16:53.214Z",
+      "lamports": 19997200475
+    },
+    {
+      "name": "confirm-patch",
+      "at": "2026-11-30T13:16:53.214Z",
+      "method": "getSignatureStatuses HTTP polling (websocket broken in sandbox)"
+    },
+    {
+      "name": [
+        87,
+        105,
+        108,
+        108,
+        32,
+        83,
+        79,
+        76,
+        32,
+        98,
+        101,
+        32,
+        97,
+        98,
+        111,
+        118,
+        101,
+        32,
+        36,
+        55,
+        49,
+        46,
+        50,
+        55,
+        32,
+        97,
+        116,
+        32,
+        49,
+        51,
+        58,
+        50,
+        57,
+        32,
+        85,
+        84,
+        67,
+        63,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "at": "2026-11-30T13:16:53.347Z",
+      "endTs": 1796045349,
+      "resolved": false,
+      "reserveYes": "2814749758263652044683",
+      "reserveNo": "2814749767106560324318"
+    },
+    {
+      "name": "trade-buy-yes-5musdc",
+      "at": "2026-11-30T13:16:56.718Z",
+      "signature": "4WtkbwPjfY2pwCCg47uxtKg3fbxnntRNqrjgxDChictr9enMFMYjyunrjjfngCoje1BxkjtjEpEEF5APcpB61jUn",
+      "explorer": "https://solscan.io/tx/4WtkbwPjfY2pwCCg47uxtKg3fbxnntRNqrjgxDChictr9enMFMYjyunrjjfngCoje1BxkjtjEpEEF5APcpB61jUn?cluster=devnet"
+    },
+    {
+      "name": "trade-buy-no-2musdc",
+      "at": "2026-11-30T13:16:59.977Z",
+      "signature": "2Ptf1WP15MCHB1aGQNr8ShA3SjHR6tFkEPMbr3TJ6WDYVj5HyAn6WKmJsj8zDfa97TbZ45SvbTXrhNuo729KC2ST",
+      "explorer": "https://solscan.io/tx/2Ptf1WP15MCHB1aGQNr8ShA3SjHR6tFkEPMbr3TJ6WDYVj5HyAn6WKmJsj8zDfa97TbZ45SvbTXrhNuo729KC2ST?cluster=devnet"
+    },
+    {
+      "name": "market-mid-state",
+      "at": "2026-11-30T13:17:00.105Z",
+      "endTs": 1796045349,
+      "resolved": false,
+      "winningSide": 0,
+      "reserveYes": "2069458791339206289067",
+      "reserveNo": "3069429442056746229245",
+      "totalYesDistributed": "975220",
+      "totalNoDistributed": "992675"
+    },
+    {
+      "name": "resolve",
+      "at": "2026-11-30T13:29:19.929Z",
+      "marketPda": "8nL6W9X1rCnF3QGW2otJU9Rxt7ABoo1W3pcBXwB7ho5N",
+      "strike": 71.27,
+      "resolvePrice": 71.28,
+      "resolveSource": "coingecko-fallback",
+      "resolvePublishTime": 1796045357,
+      "resolveAgeSec": 0,
+      "outcome": "yes",
+      "resolveSignature": "3HtX2xVYaeHviDeHc7ws4XmDBFS6iBGEcfhHhov59qUNsA8XWQQfzUuXDXzmV3sxMZ85kLpgL4yLJXF5A8UwZn1z",
+      "resolvedAt": "2026-11-30T13:29:19.891Z"
+    },
+    {
+      "name": "claim-winnings",
+      "at": "2026-11-30T13:29:22.454Z",
+      "signature": "1W3HaZGFiQnmHanBwaaioK7bHNApE5oMKENBCtQTfPd7rXakLiGZCPfsFJwPJHicwXVzpZ8EpZQNsMArYwTggfw"
+    },
+    {
+      "name": "market-final-state",
+      "at": "2026-11-30T13:29:22.499Z",
+      "resolved": true,
+      "winningSide": 1,
+      "reserveYes": "0",
+      "reserveNo": "0"
+    },
+    {
+      "name": "sol-balance-after-lamports",
+      "at": "2026-11-30T13:29:22.541Z",
+      "lamports": 19997180475
+    }
+  ],
+  "finishedAt": "2026-11-30T13:29:22.541Z",
+  "outcome": "yes",
+  "result": "PASS"
+}
