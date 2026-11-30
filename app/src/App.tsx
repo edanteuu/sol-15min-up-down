@@ -22,6 +22,13 @@ function saveTrade(t: LocalTrade) {
 }
 
 function fmtUsd(n: number) { return '$' + n.toLocaleString('en-US', { maximumFractionDigits: 2 }); }
+// Anchor-decoded market names can arrive as byte arrays (number[]) when a
+// record was written from a raw on-chain fetch — decode defensively so the
+// UI never shows a raw byte list (seen in run 6, 30 Nov 2026).
+function displayName(name: unknown): string {
+  if (Array.isArray(name)) return String.fromCharCode(...(name as number[]).filter((b) => b !== 0));
+  return String(name ?? '');
+}
 function countdown(endTs: number, now: number) {
   const s = Math.max(0, endTs - Math.floor(now / 1000));
   const m = Math.floor(s / 60); const sec = s % 60;
@@ -103,7 +110,7 @@ function LiveMarket({ burner, onTraded }: { burner: Burner | null; onTraded: () 
     <div>
       <div className="card live">
         <div className="pill">{isLive ? '● LIVE' : 'RESOLVED'}</div>
-        <h2>{live.name}</h2>
+        <h2>{displayName(live.name)}</h2>
         <div className="big-price">SOL {solPrice && !isNaN(solPrice.price) ? fmtUsd(solPrice.price) : '—'} <span className="muted">({solPrice?.source || ''})</span></div>
         <div className="meta">Strike <b>{fmtUsd(live.strike)}</b> · Seed {live.seedUsdc} mUSDC · Ends {live.endUtc.slice(11, 16)} UTC · {isLive ? <>closes in <b className="count">{countdown(live.endTs, now)}</b></> : <>resolved: <b>{live.outcome?.toUpperCase()}</b> at {live.resolvePrice ? fmtUsd(live.resolvePrice) : '—'}</>}</div>
         <div className="odds">
@@ -151,7 +158,7 @@ function PastMarkets() {
       <table><thead><tr><th>Market</th><th>Strike</th><th>Outcome</th><th>Close</th><th>Tx</th></tr></thead>
       <tbody>{[...markets].reverse().map((m) => (
         <tr key={m.marketPda}>
-          <td>{m.name}<br /><span className="muted small">{m.marketPda.slice(0, 12)}…</span></td>
+          <td>{displayName(m.name)}<br /><span className="muted small">{m.marketPda.slice(0, 12)}…</span></td>
           <td>{fmtUsd(m.strike)}</td>
           <td>{m.status === 'resolved' ? <b>{m.outcome?.toUpperCase()}</b> : 'live'}</td>
           <td>{m.resolvePrice ? fmtUsd(m.resolvePrice) : '—'}</td>
