@@ -1,0 +1,16 @@
+SOL 15-Minute Up/Down — pitch video narration (English, ~2:10)
+Scenes: 1 title card | 2 Live tab | 3 How-it-works (Live crop) | 4 Past tab | 5 Numbers tab | 6 end card
+
+Every fifteen minutes, Solana gets a new question: will SOL be above this price, yes or no? SOL 15-Minute Up/Down turns that question into a real market, priced by the pm-AMM, Paradigm's prediction-market automated market maker, running on Solana devnet.
+
+Here's how it works. A keeper creates a new binary market every fifteen minutes. The strike is the SOL price at market open. You trade yes or no with test USDC, straight from a one-tap burner wallet. No install, no signup, no real money.
+
+At expiry, the keeper resolves the market from the SOL price, and winners claim one test USDC per winning token. Everything happens on chain, and every step links to Solscan.
+
+We proved the full cycle on devnet: create, trade yes and no, resolve, and claim. Our first market closed at seventy-one dollars and twenty-eight cents, against a strike of seventy-one twenty-seven. Yes won, and the claim landed on chain.
+
+Who is it for? Anyone who watches SOL and wants a fast, fair way to put a view on the next fifteen minutes — traders, communities, and prediction-market fans who are tired of waiting a day for a market to settle.
+
+Why the pm-AMM? Its liquidity decays as expiry approaches, so prices stay honest right up to the close. And the two percent swap fee splits fifty-fifty between the market creator and the protocol. That is the revenue model: a new market every fifteen minutes, a new fee stream every fifteen minutes.
+
+The code is open source, the demo runs on devnet today, and the next step is mainnet with real users. SOL 15-Minute Up/Down: a new market every fifteen minutes.
