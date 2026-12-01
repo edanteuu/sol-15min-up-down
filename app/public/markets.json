@@ -16,7 +16,22 @@
     "resolvePrice": 71.28,
     "resolveSignature": "3HtX2xVYaeHviDeHc7ws4XmDBFS6iBGEcfhHhov59qUNsA8XWQQfzUuXDXzmV3sxMZ85kLpgL4yLJXF5A8UwZn1z",
     "resolvedAt": "2026-11-30T13:29:19.891Z",
-    "claimSignature": "1W3HaZGFiQnmHanBwaaioK7bHNApE5oMKENBCtQTfPd7rXakLiGZCPfsFJwPJHicwXVzpZ8EpZQNsMArYwTggfw"
+    "claimSignature": "1W3HaZGFiQnmHanBwaaioK7bHNApE5oMKENBCtQTfPd7rXakLiGZCPfsFJwPJHicwXVzpZ8EpZQNsMArYwTggfw",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "4WtkbwPjfY2pwCCg47uxtKg3fbxnntRNqrjgxDChictr9enMFMYjyunrjjfngCoje1BxkjtjEpEEF5APcpB61jUn"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "2Ptf1WP15MCHB1aGQNr8ShA3SjHR6tFkEPMbr3TJ6WDYVj5HyAn6WKmJsj8zDfa97TbZ45SvbTXrhNuo729KC2ST"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 182116636007516,
@@ -37,7 +52,17 @@
     "outcome": "no",
     "resolvePrice": 70.87,
     "resolveSignature": "5b52k9TV1p8KU6cPpjAqUP3ydhUkmJMe3AE1A8RemfVhXAbd6A3z7DWTxLfoDrDwQ1Fgwr3VBrzsfDcizuvMzrV6",
-    "resolvedAt": "2026-11-30T13:45:59.939Z"
+    "resolvedAt": "2026-11-30T13:45:59.939Z",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "3tj8KgiL9rcRUSfhGQZWM63GQWEiYUhZSXsEesghVNRbvBdz4sSQokeVYQZFtvyjpG2TfuXj82vKEDfW36t9XPMN"
+      }
+    ],
+    "tradeCount": 1,
+    "volumeUsdc": 5,
+    "feesUsdc": 0.1
   },
   {
     "marketId": 210935996738774,
@@ -59,7 +84,22 @@
     "resolvePrice": 73.52,
     "resolveSignature": "3ExMrCSdaMzU2Fd7gNhr2PPR6b52GRWc8eJRDfE4xDJ9imsWUhVPsBphb4Mjc5ZaXgSTaiKxWoS1Wb3MfKaJhdsz",
     "resolvedAt": "2026-12-01T15:01:50.654Z",
-    "claimSignature": "eyKaHEFGvhgXwEw9eH1obMy7SCbV3tcQtyrkaWTfgS4Med4sjxB1t8Hcsp9NHqm5mDbjPDAKHPEoH2EX5dZ7QiF"
+    "claimSignature": "eyKaHEFGvhgXwEw9eH1obMy7SCbV3tcQtyrkaWTfgS4Med4sjxB1t8Hcsp9NHqm5mDbjPDAKHPEoH2EX5dZ7QiF",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "F1gMLyNsxau31qtDQtM4y6FfFs4DBcAuUr7qhdfmmSYWYrFcfxU2hynt2kFWueVoDsZrDRfhCTQGSfyTQchvRQG"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "3gCQsSmZL4FUZnxNkTWSUuzqqgnYFAbTRY2oFzoJbL9Yat1wruQq9YuZnPVHtei6owUspj9U2wVftYvjcJmbC8z5"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 67203980428883,
@@ -80,7 +120,22 @@
     "outcome": "no",
     "resolvePrice": 72.95,
     "resolveSignature": "2gq4RvtP9YuH1F6B6iFHNzwbzGu5JxhjvTpmrqyZntkFh4JNpSFaV1DLVbCaMu2YstTzQCeq3igMNQBbxVfdERhH",
-    "resolvedAt": "2026-12-01T15:18:19.489Z"
+    "resolvedAt": "2026-12-01T15:18:19.489Z",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "3YiHNh5B3ufwYBxCmhZRW6fs9uxxe53V5NgYLvC661L6fvfi9sJMhj1E1r4tTzwJK5T2uWLot6jpHxzrdr3ndXuJ"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "5CeSkGqb12osimj5xr3XwFnMM76VF8ptArD3y8iPxPv6d8K4S9u9UQMYrC5roZ71WNru5C67fXzc7d8mMnWibSnS"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 106184238780980,
@@ -102,7 +157,22 @@
     "resolvePrice": 73.09,
     "resolveSignature": "5DupsytpYhqRUNPAHHmbz5D4z86FrGM1CkeQvpnR4Md37EegD9ReRrRFvXmb9YTVw3crwf8A82Ud9rbtTc2kKHq7",
     "resolvedAt": "2026-12-01T15:40:56.753Z",
-    "claimSignature": "5zb7LJ8t2UR76ahPUyRAAD54mimjniwYwHPeKWNLrRnVF4mNg5o2JX6HPPkYfDNag58wnhropiCtzubETJkqefN5"
+    "claimSignature": "5zb7LJ8t2UR76ahPUyRAAD54mimjniwYwHPeKWNLrRnVF4mNg5o2JX6HPPkYfDNag58wnhropiCtzubETJkqefN5",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "3BuUtSaGHVJ9SrrC3rScpNC4dAgGHDSaH8pwyFjtGvE5hVxggmbn7zYpyMrVQe9fQpFUqLdUv8D6hCDtW78JqCp"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "4ehnWao1nxDsonmAxFYPJ8LSv4HnxN5QXuA3T8xDyHrW8BsQmphBPQkCsWSNwofB2RDVLzvQAu414dNp6Bztswpi"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 6056022042673,
@@ -124,7 +194,22 @@
     "resolvePrice": 73.45,
     "resolveSignature": "44NnsqJ5AJhaZZwxRGmE3BWBtMfEuh49Qbq5mABHkvfVFqoWR2TiyPMVoDkZBEKGouuPFCW6mF2FfphyJGiwwjik",
     "resolvedAt": "2026-12-01T15:57:12.362Z",
-    "claimSignature": "3K4twtCtrabtAMTv2JoGu5gUnx6v2yymo8b3PYxB1zBbHkwK3spqQ42Z6vCSgukgCANUxoQ7YjMvT5zzsMXiNkZV"
+    "claimSignature": "3K4twtCtrabtAMTv2JoGu5gUnx6v2yymo8b3PYxB1zBbHkwK3spqQ42Z6vCSgukgCANUxoQ7YjMvT5zzsMXiNkZV",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "77z96uoYMM721b1pULQTcbgL1z7NvHgecK9fVrekYAvHLX4Q6RwUttuvbBFCmHgyncVX7mTEKE5GGZLLEp9FsKa"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "4CRvZ7B1SgYHsd6rBfqyGBwHfuNLbMAfLkyy7txUFdaHdWXwjYPJEW2LeyuowDSfqZQbsVocJt4DwvUMfKNHakU"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 233139526700842,
@@ -145,7 +230,22 @@
     "outcome": "no",
     "resolvePrice": 73.45,
     "resolveSignature": "TmtmdeLJWND1QwhaqxvRwab6gxt7YDifEkkSpUMNa8fHvbheDz9LRaAeTXGPZHiVijhn5yraKP2woeTERQZUi67",
-    "resolvedAt": "2026-12-01T16:12:42.031Z"
+    "resolvedAt": "2026-12-01T16:12:42.031Z",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "32dWZoLsdKVJqgStQgnb3RhzEZLZxq3hkvXUKrGXrP3W9omhCny469oNjieaCK3WBzWHwfWzdr4zjnFtURwjFy1J"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "5gt3D9L1SHKw9V5cgWpAf9qie3mYSZT7ym6wKXsKz3ppnK1NaJjeawLYirSCTWT1ibRJ75w4T9NXoQ67yabLtU7s"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 162159884797335,
@@ -166,7 +266,22 @@
     "outcome": "no",
     "resolvePrice": 73.15,
     "resolveSignature": "5TMAnGMu6m4jeBnTkBqzhmJ21SP8FFjNiAjRo4WE7tzHU4QxyxnbnxkK6aVvmuR3CqFAY7P71gjdzigqVP2rWfku",
-    "resolvedAt": "2026-12-01T16:28:04.848Z"
+    "resolvedAt": "2026-12-01T16:28:04.848Z",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "GEFuqFxhwdCRZgVxmDQ1LgzvazNpWDwsLczWHGXX8GwdrezpieEScQZVhmuj7SvyvebTd1NrXfG3Nu1WMTuZBMJ"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "8ztv37CuReqcwjgZeQXvaSi4s1A6RAYMRFsunBKE7xJayk7Z99Xp2XMwCqGCX4ewqhoKcEop3kDMk2hNZZyaqmn"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 36363346669249,
@@ -188,7 +303,22 @@
     "resolvePrice": 73.24,
     "resolveSignature": "3dedfC3GLS2DFLAiQ1Sd8wnDjNeZCnoGXEGZtdG1CsWykzHgEgBEkHce8rMrpQpj2escMMLtpea2v21hyYXqq2Dd",
     "resolvedAt": "2026-12-01T16:43:26.233Z",
-    "claimSignature": "3wgyaDLST61V5KnuHtwDrVZgG1L9bzMEibidbPmQSTi6B2z9FpzWE8D8VjhNiCZEsUZao8HQRZEMZvNpUAkaCdGi"
+    "claimSignature": "3wgyaDLST61V5KnuHtwDrVZgG1L9bzMEibidbPmQSTi6B2z9FpzWE8D8VjhNiCZEsUZao8HQRZEMZvNpUAkaCdGi",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "3Kb4cRMREwfdGB6exgzFL5r86SyrRfYQm2Nd7TCByJqiR6skoYtDBVRYDPi9TiXjiSpHQZGmaYJUqbcsBEZiaNEh"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "8XCK9VncabqoXZju3GpngUSFzm3ZYZDgSxpNghQcJqVP3Sa5NEHPzD6b4QU7iTPU8kwpRwZf2MsRLNmXpAewUTu"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 778809818034,
@@ -210,7 +340,22 @@
     "resolvePrice": 73.32,
     "resolveSignature": "5NbXtrc616bLLEUdMRou4pyMXhzWBiXFFtC9Qww9zfAyvsoSBkDDyc3PqgAEvccRtNHzux4RecgCfnk2cR9UmRaU",
     "resolvedAt": "2026-12-01T16:58:47.555Z",
-    "claimSignature": "LK3tar6m7t2ke8enEDGLazY4pztWYKFNkLgmzVbhRCDV3NA1kzPKbufn3yDgYE9EVi8bEsntYxEUqPFR74tA4ow"
+    "claimSignature": "LK3tar6m7t2ke8enEDGLazY4pztWYKFNkLgmzVbhRCDV3NA1kzPKbufn3yDgYE9EVi8bEsntYxEUqPFR74tA4ow",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "44SoUoiZqWMM86QTekACCWMhybXsQ7fqFuVT7r7SzNgJ6cSnSxaegrgk6Bi7RHfp4bkoDPbj1RqUSjUitwT3eFT9"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "5qMv2N5JaDSh6HnuZxX9VaVBBKX6on5482ncNAkaYoTF3NgAwnnJp8NA5wdaie4tn5nRom9PfGrwA9eFP5DLCpTS"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 167578519331164,
@@ -231,7 +376,22 @@
     "outcome": "no",
     "resolvePrice": 73.17,
     "resolveSignature": "5BNGL7vVaCma8D8ELgzNfJNhTR93JchAUu5omcPRFF2djHcqgJN2DfzHgo4p4ubWrFe4HNxBQohp1pbzFsM3qpbR",
-    "resolvedAt": "2026-12-01T17:59:43.893Z"
+    "resolvedAt": "2026-12-01T17:59:43.893Z",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "3tpPwSDi7ig8RvmCRtdSWUBjNq7eKaTVB7M6gNPfk4k2KZT1QYqXxp5VZRoz2pcKJD7jcWyRqQW1HHfL2GqxDfvY"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "5oNoTSgM1hqRdthEyHBjr1emKRsS28DqqgubDwvk5En1BHQAMiRgLz6D1z3eEp9P3rKKiNaSqFfhahtLzRmjTkZL"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 218110498506916,
@@ -252,7 +412,22 @@
     "outcome": "no",
     "resolvePrice": 72.95,
     "resolveSignature": "3taXBam7WhuAjeZ4qfbA4NDzGWBK4QKyLVMsRcopLK1janumxefszsZMnm9LUQwz6h5kERnSoG3kFMuijApjaBdM",
-    "resolvedAt": "2026-12-01T18:15:12.991Z"
+    "resolvedAt": "2026-12-01T18:15:12.991Z",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "mLWRe3mDPzCWN679fuqCJk4sHEf3YYzvXQJ1gtt1zdREDT8H9YyELSzG5aisRBaVWKRzHzb9SzGQ5YE7KHXtMNR"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "5P3QgL29TxcK5YQ35No6zbnZq2An1pKB8ZaQPwS4g4AvKuw8nXLdqnHkvJmrf6oVEwi5V3hx11WXvrLRi64HRTNz"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 146900847808723,
@@ -274,7 +449,22 @@
     "resolvePrice": 73.07,
     "resolveSignature": "4CcCUfkNEYE7Sqg17iUYDHk52BxTZ5vdTCk5qTcB1wFyYq125o5EbUWRL355fyZnQpksZddX4P8FULc6dULbUSRN",
     "resolvedAt": "2026-12-01T18:30:38.898Z",
-    "claimSignature": "35zUG2MzBuHCdpEiS5Bb98S5smUzHDB9xTavwSFxubrRczTSdZLkzAMkXxwYS6GhFPPcmSToRrKguRnLTLwP8iQR"
+    "claimSignature": "35zUG2MzBuHCdpEiS5Bb98S5smUzHDB9xTavwSFxubrRczTSdZLkzAMkXxwYS6GhFPPcmSToRrKguRnLTLwP8iQR",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "2dR9hR6qN91ZJ33akffXQKdBMNuikJLvQYHkszqf3Wd6yLZhPbi9fV9K5vi2Zj6RoLaZvbJuCyXydasdpDTfprS6"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "4RXhSoFyqV1FLeLy135mAv3qZQQNrifeAR7XGqJVPNL6VtWn9H2HBKs6wB2mhz1fdmwbG5Hmkv7Zrqgf5PWBwYzN"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 51680330685632,
@@ -296,7 +486,22 @@
     "resolvePrice": 73.73,
     "resolveSignature": "3tcD2BPXrKaUf1tX8mjkKtALaAT3bZfygVrYxgPDodwBzshPntnnWuErhspFj3ifXJPnUKjUm9rvYMX4FiWXy3tv",
     "resolvedAt": "2026-12-01T18:46:09.010Z",
-    "claimSignature": "C6hkbi4nC8GNJjS6noB8zF2WLQ9S9pPLmS8JR22NrNjLfaY4SXrqr81ACt9MTihYSg1buVJ6ywTcCAu3WEEg61C"
+    "claimSignature": "C6hkbi4nC8GNJjS6noB8zF2WLQ9S9pPLmS8JR22NrNjLfaY4SXrqr81ACt9MTihYSg1buVJ6ywTcCAu3WEEg61C",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "C3MYHRkaF7rC1KpNK56LEMexCKZ28Akih2fWGgpJfY3gAtPdVusaBQhMGQqny345dmQgiZmS9KNmeopMB4qUrCJ"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "7QV1n67enHXBTbTytAeXTxVXp3Xk7G17fAfLLhHBQHUa8kkpHi4JTVMKxZm5iF9aRyXUYVLbx2rA4q16VGHzbeG"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 172309738009543,
@@ -317,7 +522,22 @@
     "outcome": "no",
     "resolvePrice": 73.65,
     "resolveSignature": "36imgSnBje83Jb9ToxFNnqniJrNQyWGJcjSdLsYvi7XzaBAnh69U4SkRPCuxyqUqn4k8drzKQtEEoxYJBcHyTDA1",
-    "resolvedAt": "2026-12-01T19:01:33.546Z"
+    "resolvedAt": "2026-12-01T19:01:33.546Z",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "52pQsZhfxKPQEqBz9h6yyJDR2usD7N8K7RHVYBK3SgeDKWhe1A5DdLqLYYsTuGGqcbDSzSDVWDC5AUY8Rw6YiKaM"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "4Gj7MCW4st5eCiKnzhVhTYD4uQtTyTx5QG2H77c6ERqQyfQwYmE6RmdRDmF8oDifoR2yUaNRYW1KRRiiyy4k11Bo"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 18357998649402,
@@ -339,7 +559,22 @@
     "resolvePrice": 73.71,
     "resolveSignature": "22EwXVoec8CVDGJSuAyHhveyyC3LJwHAHiw2QretEPrtnQjQ4fqQhfnZHEFpyESv9MJnhvxP7o7uJ7jDBTh9EFA3",
     "resolvedAt": "2026-12-01T19:16:56.607Z",
-    "claimSignature": "juh5i3Tnmgkc53exBh6WHnNUMg1KpkXS8aqr5KQkGuG67HpKNoTRkXqM8LGNLEFo4xUZZVjTKx5sUF3Y88A33QD"
+    "claimSignature": "juh5i3Tnmgkc53exBh6WHnNUMg1KpkXS8aqr5KQkGuG67HpKNoTRkXqM8LGNLEFo4xUZZVjTKx5sUF3Y88A33QD",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "51vpNiiXsT1byUDGsoDFx2ecHiqMaYKkxQmXg2taR3mZg3tC8UtjuYwJ6ZZnG7ZapZGbXtavDGe3pFa4zdoB1gp7"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "5nnnh7VMLSPfJhzix3vAgaq1DFsa2vGeuModCHFJbzPxt39xodTXeE5HdFL3sN9C1F5C7S6yXGyxTsotgCd4HWVi"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 23652808621973,
@@ -361,7 +596,22 @@
     "resolvePrice": 73.68,
     "resolveSignature": "3yaBoehF6iNzaKG7rNkfddmYFp8RGr2hBEWByMsyNVeLH4nstaCfzhnuB1HD8V5JT2BFJYcnaAnS4AcBaMUSEHSb",
     "resolvedAt": "2026-12-01T19:47:37.545Z",
-    "claimSignature": "5rxPQkFsoTY3rcE5Zaai2RQBxTP4RQdyGvz62CDTmTuduzZ16RAWoxBXeB5gXsN2sbTkdp9FPJCFYXLgsrczd9xV"
+    "claimSignature": "5rxPQkFsoTY3rcE5Zaai2RQBxTP4RQdyGvz62CDTmTuduzZ16RAWoxBXeB5gXsN2sbTkdp9FPJCFYXLgsrczd9xV",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "5HzuwU5Xwj8PCmyThF3zhcvmtwD956vfZfUSR7MaFuckAjvoaDjvg4rWh7hwS8ag6AgQPKfuGHtBbnUMGTdyej2a"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "2y87UZUMSAF8CJ3gwxdftHtvXEPjRTmXfqWzpXc3iUc69EyfG63bThQyBSC4Wyr3pa67qRLHFcZvGR9mGbk3SFmo"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   },
   {
     "marketId": 256765227317674,
@@ -383,6 +633,21 @@
     "resolvePrice": 73.68,
     "resolveSignature": "3zezZ7d2WPwAjqrQg2pDn4vswkYtuuxKZPYGW5sMhnLUTLCXLHJU9mxXx67499fHYRj2qM7B11KiUtQx16E5Ssa5",
     "resolvedAt": "2026-12-01T19:47:20.293Z",
-    "claimSignature": "4K4f3GKqiJkfGzQ6GtuTmC4LjXDdWK4mFRw42oG3FtREAmW7AddouieRmURpw3yVCU4EJbopMaRB2QecGsi1x895"
+    "claimSignature": "4K4f3GKqiJkfGzQ6GtuTmC4LjXDdWK4mFRw42oG3FtREAmW7AddouieRmURpw3yVCU4EJbopMaRB2QecGsi1x895",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "e61rYCEzStHnJeh119wrPpA7kD3watqePmkkGKV8hajvatuNQAH9HfZBB9bgQyFQJrFMWBhqYbKwPSLFEnruKkn"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "3m8vGjbHvnKdBxCi2dgtqdQKsx4tUtQaxzrFKgNmMFRRSvPfzqS1c6TdenXM4odVDhfnxhjjyzmSMcnwSbxS3gdZ"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   }
 ]
