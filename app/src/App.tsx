@@ -162,7 +162,8 @@ function PastMarkets() {
           <td>{fmtUsd(m.strike)}</td>
           <td>{m.status === 'resolved' ? <b>{m.outcome?.toUpperCase()}</b> : 'live'}</td>
           <td>{m.resolvePrice ? fmtUsd(m.resolvePrice) : '—'}</td>
-          <td>{m.resolveSignature ? <a href={`https://solscan.io/tx/${m.resolveSignature}?cluster=devnet`} target="_blank" rel="noreferrer">resolve ↗</a> : m.createSignature ? <a href={`https://solscan.io/tx/${m.createSignature}?cluster=devnet`} target="_blank" rel="noreferrer">create ↗</a> : '—'}</td>
+          <td>{m.resolveSignature ? <a href={`https://solscan.io/tx/${m.resolveSignature}?cluster=devnet`} target="_blank" rel="noreferrer">resolve ↗</a> : m.createSignature ? <a href={`https://solscan.io/tx/${m.createSignature}?cluster=devnet`} target="_blank" rel="noreferrer">create ↗</a> : '—'}
+          {(m.trades || []).map((t) => (<span key={t.signature}><br /><a href={`https://solscan.io/tx/${t.signature}?cluster=devnet`} target="_blank" rel="noreferrer">{t.side.toUpperCase()} {t.amountUsdc} ↗</a></span>))}</td>
         </tr>))}
       </tbody></table>
     </div>
@@ -188,6 +189,9 @@ function Numbers() {
   }, []);
   const resolved = markets.filter((m) => m.status === 'resolved').length;
   const seed = markets.reduce((a, m) => a + (m.seedUsdc || 0), 0);
+  const totalTrades = markets.reduce((a, m) => a + (m.tradeCount || 0), 0);
+  const totalVolume = markets.reduce((a, m) => a + (m.volumeUsdc || 0), 0);
+  const totalFees = markets.reduce((a, m) => a + (m.feesUsdc || 0), 0);
   const localTrades = loadTrades();
   const localVolume = localTrades.reduce((a, t) => a + t.amountUsdc, 0);
   return (
@@ -196,12 +200,15 @@ function Numbers() {
       <div className="grid">
         <div className="stat"><b>{markets.length}</b><span>markets created</span></div>
         <div className="stat"><b>{resolved}</b><span>resolved</span></div>
+        <div className="stat"><b>{totalTrades}</b><span>trades (all wallets)</span></div>
+        <div className="stat"><b>{fmtUsd(totalVolume)}</b><span>volume (mUSDC)</span></div>
+        <div className="stat"><b>{totalFees.toFixed(2)}</b><span>fees at 2% (mUSDC)</span></div>
         <div className="stat"><b>{seed} mUSDC</b><span>seed liquidity (devnet)</span></div>
         <div className="stat"><b>{onchain ? (onchain.yes + onchain.no).toFixed(1) : '—'}</b><span>outcome tokens distributed (on-chain)</span></div>
         <div className="stat"><b>{localTrades.length}</b><span>trades from this browser</span></div>
         <div className="stat"><b>{fmtUsd(localVolume)}</b><span>volume from this browser (mUSDC)</span></div>
       </div>
-      <p className="muted small">On-chain numbers come from the pm-AMM market accounts (totalYesDistributed + totalNoDistributed). Browser trades are local counts only. A full indexer that counts distinct wallets, all trades and fees across every wallet is a stretch goal — the market accounts are the verifiable source of truth, and every create/resolve tx links to Solscan on the Past tab.</p>
+      <p className="muted small">Trade, volume and fee totals come from the keeper's published settlement log: every trade signature is recorded in the repo's test-evidence files and linked from the Past tab, so each number is checkable on Solscan. Fees are computed at the pm-AMM's 2% swap fee (market accounts expose no fee field). Outcome tokens are read live from the pm-AMM market accounts (totalYesDistributed + totalNoDistributed). So far all trades are the keeper and its test wallets on devnet — no real users yet. Browser trades are local counts only.</p>
     </div>
   );
 }
