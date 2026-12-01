@@ -1,61 +1,60 @@
 {
-  "startedAt": "2026-12-01T15:03:05.682Z",
+  "startedAt": "2026-12-01T17:44:22.535Z",
   "target": 8,
-  "startCompleted": 1,
   "cycles": [
     {
       "attempt": 1,
-      "evidenceFile": "test-cycle-2026-12-01T15-18-22Z.json",
-      "marketPda": "BhNdTw4kFgD5mebYdxdNqRn21SRbRcuDvvnieqXYfC6R",
-      "marketName": "Will SOL be above $73.37 at 15:18 UTC?",
-      "strike": 73.37,
+      "evidenceFile": "test-cycle-2026-12-01T17-59-47Z.json",
+      "marketPda": "B2JSRXGqtZYaJYJS58DQtKDg74jCV2JKJNPXz4apzsBL",
+      "marketName": "Will SOL be above $73.35 at 17:59 UTC?",
+      "strike": 73.35,
       "strikeSource": "coingecko-fallback",
-      "close": 72.95,
+      "close": 73.17,
       "closeSource": "coingecko-fallback",
       "outcome": "no",
       "result": "PASS",
       "seedUsdc": 10,
       "midState": {
-        "totalYesDistributed": "23687",
-        "totalNoDistributed": "33319"
+        "totalYesDistributed": "36300",
+        "totalNoDistributed": "55617"
       },
       "finalState": {
         "resolved": true,
         "winningSide": 2
       },
-      "claimSignature": "2X7Kh1J8b1K7RLiVrhZa6NTPGodmKkRFwpJSytpSbhtQ9EBEdGwMzHhq1rZgD4YM9p3uo5U8sSmCUsMXTqNuVYJK",
+      "claimSignature": "4NymAXDbvbHuaCV8X9HwZDJE62a4zdJBLy6uct1EiF18DHpCBCXdYYPm2Ka7npMhYSETAZ5jWr2zvsQCs7e77HSo",
       "checks": [
         {
           "name": "create",
-          "signature": "635qoxUtuhzNVudGHk6UfzC4UpABaUiQfsNHS4GLPV27tDb4dpTPbZpQH571oRbQFKNmVgfy2tmPBKejnnMTTUFW",
+          "signature": "5rLTGGoRLNiX8PHCtoQRNBiDXgd4CrVFFwfbgTDAYfHGxotRoHG4mVoVLJLknUq5T5v6gNegtferLmW6RnuF1AhD",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-yes",
-          "signature": "3YiHNh5B3ufwYBxCmhZRW6fs9uxxe53V5NgYLvC661L6fvfi9sJMhj1E1r4tTzwJK5T2uWLot6jpHxzrdr3ndXuJ",
+          "signature": "3tpPwSDi7ig8RvmCRtdSWUBjNq7eKaTVB7M6gNPfk4k2KZT1QYqXxp5VZRoz2pcKJD7jcWyRqQW1HHfL2GqxDfvY",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-no",
-          "signature": "5CeSkGqb12osimj5xr3XwFnMM76VF8ptArD3y8iPxPv6d8K4S9u9UQMYrC5roZ71WNru5C67fXzc7d8mMnWibSnS",
+          "signature": "5oNoTSgM1hqRdthEyHBjr1emKRsS28DqqgubDwvk5En1BHQAMiRgLz6D1z3eEp9P3rKKiNaSqFfhahtLzRmjTkZL",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "resolve",
-          "signature": "2gq4RvtP9YuH1F6B6iFHNzwbzGu5JxhjvTpmrqyZntkFh4JNpSFaV1DLVbCaMu2YstTzQCeq3igMNQBbxVfdERhH",
+          "signature": "5BNGL7vVaCma8D8ELgzNfJNhTR93JchAUu5omcPRFF2djHcqgJN2DfzHgo4p4ubWrFe4HNxBQohp1pbzFsM3qpbR",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "claim",
-          "signature": "2X7Kh1J8b1K7RLiVrhZa6NTPGodmKkRFwpJSytpSbhtQ9EBEdGwMzHhq1rZgD4YM9p3uo5U8sSmCUsMXTqNuVYJK",
+          "signature": "4NymAXDbvbHuaCV8X9HwZDJE62a4zdJBLy6uct1EiF18DHpCBCXdYYPm2Ka7npMhYSETAZ5jWr2zvsQCs7e77HSo",
           "status": "finalized",
           "err": null,
           "ok": true
@@ -65,46 +64,57 @@
     },
     {
       "attempt": 2,
-      "marketPda": "BzjTo41tBNeaXQLJBruvrZ5jsZ2vzXkbjTCUCZwA3XfA",
-      "recovered": true,
-      "note": "resolved+claimed manually after runtime restart 2026-12-01T15:40:54Z; price-feed outage 15:34-15:40Z caused original resolve failure",
-      "strike": 72.95,
-      "close": 73.09,
+      "evidenceFile": "test-cycle-2026-12-01T18-15-16Z.json",
+      "marketPda": "Ax2o8CkDCFYm3DmFHheEuYaHohuc3NCKcajXj1aq65dr",
+      "marketName": "Will SOL be above $73.09 at 18:15 UTC?",
+      "strike": 73.09,
+      "strikeSource": "coingecko-fallback",
+      "close": 72.95,
       "closeSource": "coingecko-fallback",
-      "outcome": "yes",
-      "claimSignature": "5zb7LJ8t2UR76ahPUyRAAD54mimjniwYwHPeKWNLrRnVF4mNg5o2JX6HPPkYfDNag58wnhropiCtzubETJkqefN5",
+      "outcome": "no",
+      "result": "PASS",
+      "seedUsdc": 10,
+      "midState": {
+        "totalYesDistributed": "27214",
+        "totalNoDistributed": "41682"
+      },
+      "finalState": {
+        "resolved": true,
+        "winningSide": 2
+      },
+      "claimSignature": "xmkBwbJ7xV5vdZhXB7G2uMx7Lp9fqu8eQHRnfBHxPYWvr3SD48maJrtN5z7jqiTLx5WTiTgJ9eBdQCzEEeHTEho",
       "checks": [
         {
           "name": "create",
-          "signature": "2hnr1f8pQETgkfkHaSUJBu9nEBfD34rYeWZM2jeFkiZJmJkRqx4hTs93pMs1aHKmq7ZWbcou9HR8uuiuWJRqob2J",
+          "signature": "aiQ7xs1wzaHvJ54vZtHcPpYkmAHrd9WbE7aPoQzv44LKQipyZJWtyKD6MmU5rqautxT2NRaoHJP7mSbTJV5kS4e",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-yes",
-          "signature": "3BuUtSaGHVJ9SrrC3rScpNC4dAgGHDSaH8pwyFjtGvE5hVxggmbn7zYpyMrVQe9fQpFUqLdUv8D6hCDtW78JqCp",
+          "signature": "mLWRe3mDPzCWN679fuqCJk4sHEf3YYzvXQJ1gtt1zdREDT8H9YyELSzG5aisRBaVWKRzHzb9SzGQ5YE7KHXtMNR",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-no",
-          "signature": "4ehnWao1nxDsonmAxFYPJ8LSv4HnxN5QXuA3T8xDyHrW8BsQmphBPQkCsWSNwofB2RDVLzvQAu414dNp6Bztswpi",
+          "signature": "5P3QgL29TxcK5YQ35No6zbnZq2An1pKB8ZaQPwS4g4AvKuw8nXLdqnHkvJmrf6oVEwi5V3hx11WXvrLRi64HRTNz",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "resolve",
-          "signature": "5DupsytpYhqRUNPAHHmbz5D4z86FrGM1CkeQvpnR4Md37EegD9ReRrRFvXmb9YTVw3crwf8A82Ud9rbtTc2kKHq7",
+          "signature": "3taXBam7WhuAjeZ4qfbA4NDzGWBK4QKyLVMsRcopLK1janumxefszsZMnm9LUQwz6h5kERnSoG3kFMuijApjaBdM",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "claim",
-          "signature": "5zb7LJ8t2UR76ahPUyRAAD54mimjniwYwHPeKWNLrRnVF4mNg5o2JX6HPPkYfDNag58wnhropiCtzubETJkqefN5",
+          "signature": "xmkBwbJ7xV5vdZhXB7G2uMx7Lp9fqu8eQHRnfBHxPYWvr3SD48maJrtN5z7jqiTLx5WTiTgJ9eBdQCzEEeHTEho",
           "status": "finalized",
           "err": null,
           "ok": true
@@ -114,92 +124,57 @@
     },
     {
       "attempt": 3,
-      "marketPda": null,
-      "note": "create never landed"
-    },
-    {
-      "attempt": 4,
-      "marketPda": null,
-      "note": "create never landed"
-    },
-    {
-      "attempt": 5,
-      "marketPda": null,
-      "note": "create never landed"
-    },
-    {
-      "attempt": 6,
-      "marketPda": null,
-      "note": "create never landed"
-    },
-    {
-      "attempt": 7,
-      "marketPda": null,
-      "note": "create never landed"
-    },
-    {
-      "attempt": 8,
-      "marketPda": null,
-      "note": "create never landed"
-    },
-    {
-      "attempt": 9,
-      "marketPda": null,
-      "note": "create never landed"
-    },
-    {
-      "attempt": 10,
-      "evidenceFile": "test-cycle-2026-12-01T15-57-16Z.json",
-      "marketPda": "9G9YQyVcaH4g2ubSSX27gYotzCjHfJZLsUsfQutHhWyo",
-      "marketName": "Will SOL be above $73.04 at 15:57 UTC?",
-      "strike": 73.04,
+      "evidenceFile": "test-cycle-2026-12-01T18-30-42Z.json",
+      "marketPda": "BUHKtYexb8xoJZsdWFeamJpezqe5bXpNwkXLfKBxTHXr",
+      "marketName": "Will SOL be above $72.95 at 18:30 UTC?",
+      "strike": 72.95,
       "strikeSource": "coingecko-fallback",
-      "close": 73.45,
+      "close": 73.07,
       "closeSource": "coingecko-fallback",
       "outcome": "yes",
       "result": "PASS",
       "seedUsdc": 10,
       "midState": {
-        "totalYesDistributed": "27184",
-        "totalNoDistributed": "41636"
+        "totalYesDistributed": "32796",
+        "totalNoDistributed": "47280"
       },
       "finalState": {
         "resolved": true,
         "winningSide": 1
       },
-      "claimSignature": "3K4twtCtrabtAMTv2JoGu5gUnx6v2yymo8b3PYxB1zBbHkwK3spqQ42Z6vCSgukgCANUxoQ7YjMvT5zzsMXiNkZV",
+      "claimSignature": "35zUG2MzBuHCdpEiS5Bb98S5smUzHDB9xTavwSFxubrRczTSdZLkzAMkXxwYS6GhFPPcmSToRrKguRnLTLwP8iQR",
       "checks": [
         {
           "name": "create",
-          "signature": "38MSDBU9LVedCm8afiBD2V74h4CnGQYtKvDRHWKHsxWLkzigeu27jYPEZRCGfRAVqQvQiLqh1j9E2yxCLhpxLxzU",
+          "signature": "3GoAqoh6xACPxmY46eGXGAJ37ECRsm5S9RQGg2tfk5c2zMtbPf1oyeZ643quw8UwNY4J7y2fGZUWgUcP7qFydrhr",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-yes",
-          "signature": "77z96uoYMM721b1pULQTcbgL1z7NvHgecK9fVrekYAvHLX4Q6RwUttuvbBFCmHgyncVX7mTEKE5GGZLLEp9FsKa",
+          "signature": "2dR9hR6qN91ZJ33akffXQKdBMNuikJLvQYHkszqf3Wd6yLZhPbi9fV9K5vi2Zj6RoLaZvbJuCyXydasdpDTfprS6",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-no",
-          "signature": "4CRvZ7B1SgYHsd6rBfqyGBwHfuNLbMAfLkyy7txUFdaHdWXwjYPJEW2LeyuowDSfqZQbsVocJt4DwvUMfKNHakU",
+          "signature": "4RXhSoFyqV1FLeLy135mAv3qZQQNrifeAR7XGqJVPNL6VtWn9H2HBKs6wB2mhz1fdmwbG5Hmkv7Zrqgf5PWBwYzN",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "resolve",
-          "signature": "44NnsqJ5AJhaZZwxRGmE3BWBtMfEuh49Qbq5mABHkvfVFqoWR2TiyPMVoDkZBEKGouuPFCW6mF2FfphyJGiwwjik",
+          "signature": "4CcCUfkNEYE7Sqg17iUYDHk52BxTZ5vdTCk5qTcB1wFyYq125o5EbUWRL355fyZnQpksZddX4P8FULc6dULbUSRN",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "claim",
-          "signature": "3K4twtCtrabtAMTv2JoGu5gUnx6v2yymo8b3PYxB1zBbHkwK3spqQ42Z6vCSgukgCANUxoQ7YjMvT5zzsMXiNkZV",
+          "signature": "35zUG2MzBuHCdpEiS5Bb98S5smUzHDB9xTavwSFxubrRczTSdZLkzAMkXxwYS6GhFPPcmSToRrKguRnLTLwP8iQR",
           "status": "finalized",
           "err": null,
           "ok": true
@@ -208,58 +183,118 @@
       "allSignaturesOk": true
     },
     {
-      "attempt": 11,
-      "evidenceFile": "test-cycle-2026-12-01T16-12-45Z.json",
-      "marketPda": "5KUNScfYevqU5DT4SAx8Kh2TvQFXJeVjRNNoLVsDkCXk",
-      "marketName": "Will SOL be above $73.45 at 16:12 UTC?",
-      "strike": 73.45,
+      "attempt": 4,
+      "evidenceFile": "test-cycle-2026-12-01T18-46-13Z.json",
+      "marketPda": "ekswCMMwSbYHNHb1F9sMR1RBf5Ce8PV7mGJN1nJZJMq",
+      "marketName": "Will SOL be above $73.06 at 18:45 UTC?",
+      "strike": 73.06,
       "strikeSource": "coingecko-fallback",
-      "close": 73.45,
+      "close": 73.73,
+      "closeSource": "coingecko-fallback",
+      "outcome": "yes",
+      "result": "PASS",
+      "seedUsdc": 10,
+      "midState": {
+        "totalYesDistributed": "36300",
+        "totalNoDistributed": "55617"
+      },
+      "finalState": {
+        "resolved": true,
+        "winningSide": 1
+      },
+      "claimSignature": "C6hkbi4nC8GNJjS6noB8zF2WLQ9S9pPLmS8JR22NrNjLfaY4SXrqr81ACt9MTihYSg1buVJ6ywTcCAu3WEEg61C",
+      "checks": [
+        {
+          "name": "create",
+          "signature": "2tyiwkugDrtERHFkbxrBHo4MBs6RZ2RwUhnwJqBbm85GWAdm3LgkjPADSft1HvUxvopRQJrLAEZpx5HdXHUgeDUf",
+          "status": "finalized",
+          "err": null,
+          "ok": true
+        },
+        {
+          "name": "buy-yes",
+          "signature": "C3MYHRkaF7rC1KpNK56LEMexCKZ28Akih2fWGgpJfY3gAtPdVusaBQhMGQqny345dmQgiZmS9KNmeopMB4qUrCJ",
+          "status": "finalized",
+          "err": null,
+          "ok": true
+        },
+        {
+          "name": "buy-no",
+          "signature": "7QV1n67enHXBTbTytAeXTxVXp3Xk7G17fAfLLhHBQHUa8kkpHi4JTVMKxZm5iF9aRyXUYVLbx2rA4q16VGHzbeG",
+          "status": "finalized",
+          "err": null,
+          "ok": true
+        },
+        {
+          "name": "resolve",
+          "signature": "3tcD2BPXrKaUf1tX8mjkKtALaAT3bZfygVrYxgPDodwBzshPntnnWuErhspFj3ifXJPnUKjUm9rvYMX4FiWXy3tv",
+          "status": "finalized",
+          "err": null,
+          "ok": true
+        },
+        {
+          "name": "claim",
+          "signature": "C6hkbi4nC8GNJjS6noB8zF2WLQ9S9pPLmS8JR22NrNjLfaY4SXrqr81ACt9MTihYSg1buVJ6ywTcCAu3WEEg61C",
+          "status": "finalized",
+          "err": null,
+          "ok": true
+        }
+      ],
+      "allSignaturesOk": true
+    },
+    {
+      "attempt": 5,
+      "evidenceFile": "test-cycle-2026-12-01T19-01-36Z.json",
+      "marketPda": "5j4nmmkbcyxY3LgJbYp1ev7SD6Vg9mQcPK4J2dZ9pm73",
+      "marketName": "Will SOL be above $73.73 at 19:01 UTC?",
+      "strike": 73.73,
+      "strikeSource": "coingecko-fallback",
+      "close": 73.65,
       "closeSource": "coingecko-fallback",
       "outcome": "no",
       "result": "PASS",
       "seedUsdc": 10,
       "midState": {
-        "totalYesDistributed": "27214",
-        "totalNoDistributed": "41682"
+        "totalYesDistributed": "21611",
+        "totalNoDistributed": "36048"
       },
       "finalState": {
         "resolved": true,
         "winningSide": 2
       },
-      "claimSignature": "5ZbxkqzfTiHTGNRr3BRY9xUscnSj3zy9Wv1zZr5wXJphAkz1UnipmFTMKn4yMhn1GLeUh4c3Ra9yY2pnkeRoj3CK",
+      "claimSignature": "3MsY8iGxd7nM7SmC79eMXaDkqvg9jVTFutZAVUDRAPtpDVKLx1gWrKDycr6RS32Ut3Bj9BYTqVAS1bCG6GeZVRNc",
       "checks": [
         {
           "name": "create",
-          "signature": "5zRdyL6bqYnGjcHVxujn44Mf7w9HZLVZ42JjowGsYTe2FSsHWJo8PYnu36U2PqbQ4my4yU9iPiet9yoBH2N3WutY",
+          "signature": "5JLKpgsCWu9VBoRHqxoHG3tjX71dTjDhBDVF2viX3toc6KCusUC6SXUsTgQXZxBuhHgh3P7mraBy9uHWLak4zM3J",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-yes",
-          "signature": "32dWZoLsdKVJqgStQgnb3RhzEZLZxq3hkvXUKrGXrP3W9omhCny469oNjieaCK3WBzWHwfWzdr4zjnFtURwjFy1J",
+          "signature": "52pQsZhfxKPQEqBz9h6yyJDR2usD7N8K7RHVYBK3SgeDKWhe1A5DdLqLYYsTuGGqcbDSzSDVWDC5AUY8Rw6YiKaM",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-no",
-          "signature": "5gt3D9L1SHKw9V5cgWpAf9qie3mYSZT7ym6wKXsKz3ppnK1NaJjeawLYirSCTWT1ibRJ75w4T9NXoQ67yabLtU7s",
+          "signature": "4Gj7MCW4st5eCiKnzhVhTYD4uQtTyTx5QG2H77c6ERqQyfQwYmE6RmdRDmF8oDifoR2yUaNRYW1KRRiiyy4k11Bo",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "resolve",
-          "signature": "TmtmdeLJWND1QwhaqxvRwab6gxt7YDifEkkSpUMNa8fHvbheDz9LRaAeTXGPZHiVijhn5yraKP2woeTERQZUi67",
+          "signature": "36imgSnBje83Jb9ToxFNnqniJrNQyWGJcjSdLsYvi7XzaBAnh69U4SkRPCuxyqUqn4k8drzKQtEEoxYJBcHyTDA1",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "claim",
-          "signature": "5ZbxkqzfTiHTGNRr3BRY9xUscnSj3zy9Wv1zZr5wXJphAkz1UnipmFTMKn4yMhn1GLeUh4c3Ra9yY2pnkeRoj3CK",
+          "signature": "3MsY8iGxd7nM7SmC79eMXaDkqvg9jVTFutZAVUDRAPtpDVKLx1gWrKDycr6RS32Ut3Bj9BYTqVAS1bCG6GeZVRNc",
           "status": "finalized",
           "err": null,
           "ok": true
@@ -268,15 +303,15 @@
       "allSignaturesOk": true
     },
     {
-      "attempt": 12,
-      "evidenceFile": "test-cycle-2026-12-01T16-28-07Z.json",
-      "marketPda": "AX62BED8X4j8xtUSMQBQXumfg5CChvyQtndRTfgbr7Cg",
-      "marketName": "Will SOL be above $73.4 at 16:27 UTC?",
-      "strike": 73.4,
+      "attempt": 6,
+      "evidenceFile": "test-cycle-2026-12-01T19-17-00Z.json",
+      "marketPda": "7nwp4S9cqt1zfvnmRTvxVZRUBUNuUiHdUwqoX29E7Mo",
+      "marketName": "Will SOL be above $73.65 at 19:16 UTC?",
+      "strike": 73.65,
       "strikeSource": "coingecko-fallback",
-      "close": 73.15,
+      "close": 73.71,
       "closeSource": "coingecko-fallback",
-      "outcome": "no",
+      "outcome": "yes",
       "result": "PASS",
       "seedUsdc": 10,
       "midState": {
@@ -285,41 +320,41 @@
       },
       "finalState": {
         "resolved": true,
-        "winningSide": 2
+        "winningSide": 1
       },
-      "claimSignature": "3FnbsJYjwe6LXGvBgd25tn1kKX2rgRb4UB8eP3NPmTCN3Nc5wz9eWJA9ZAVxuc2V2cA6XNzKyEfMurPmfyDc7NeE",
+      "claimSignature": "juh5i3Tnmgkc53exBh6WHnNUMg1KpkXS8aqr5KQkGuG67HpKNoTRkXqM8LGNLEFo4xUZZVjTKx5sUF3Y88A33QD",
       "checks": [
         {
           "name": "create",
-          "signature": "pukdSRNDvC3ZspEELkmjEBpfVfysco1RmeLoYhHYTdgHrBzvXv932MQLXamb4gynFkJbh1H4wgns4grQn57YuZ1",
+          "signature": "4Xpvs7bEgzBdqR5Z6Wwtk8GhLt9XBimpboHYwopa9biCyqYGvkYhurohtZXZS8rKj9oLh3bMy4o8WKsKxNQbhzGa",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-yes",
-          "signature": "GEFuqFxhwdCRZgVxmDQ1LgzvazNpWDwsLczWHGXX8GwdrezpieEScQZVhmuj7SvyvebTd1NrXfG3Nu1WMTuZBMJ",
+          "signature": "51vpNiiXsT1byUDGsoDFx2ecHiqMaYKkxQmXg2taR3mZg3tC8UtjuYwJ6ZZnG7ZapZGbXtavDGe3pFa4zdoB1gp7",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-no",
-          "signature": "8ztv37CuReqcwjgZeQXvaSi4s1A6RAYMRFsunBKE7xJayk7Z99Xp2XMwCqGCX4ewqhoKcEop3kDMk2hNZZyaqmn",
+          "signature": "5nnnh7VMLSPfJhzix3vAgaq1DFsa2vGeuModCHFJbzPxt39xodTXeE5HdFL3sN9C1F5C7S6yXGyxTsotgCd4HWVi",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "resolve",
-          "signature": "5TMAnGMu6m4jeBnTkBqzhmJ21SP8FFjNiAjRo4WE7tzHU4QxyxnbnxkK6aVvmuR3CqFAY7P71gjdzigqVP2rWfku",
+          "signature": "22EwXVoec8CVDGJSuAyHhveyyC3LJwHAHiw2QretEPrtnQjQ4fqQhfnZHEFpyESv9MJnhvxP7o7uJ7jDBTh9EFA3",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "claim",
-          "signature": "3FnbsJYjwe6LXGvBgd25tn1kKX2rgRb4UB8eP3NPmTCN3Nc5wz9eWJA9ZAVxuc2V2cA6XNzKyEfMurPmfyDc7NeE",
+          "signature": "juh5i3Tnmgkc53exBh6WHnNUMg1KpkXS8aqr5KQkGuG67HpKNoTRkXqM8LGNLEFo4xUZZVjTKx5sUF3Y88A33QD",
           "status": "finalized",
           "err": null,
           "ok": true
@@ -328,58 +363,58 @@
       "allSignaturesOk": true
     },
     {
-      "attempt": 13,
-      "evidenceFile": "test-cycle-2026-12-01T16-43-29Z.json",
-      "marketPda": "2PYs8f4YPu1ieCztjFvTed1pyHCxDUsACruCvAqHJUo6",
-      "marketName": "Will SOL be above $73.15 at 16:43 UTC?",
-      "strike": 73.15,
+      "attempt": 7,
+      "evidenceFile": "test-cycle-2026-12-01T19-47-25Z.json",
+      "marketPda": "7XP1VfJrXpjQX2W4WzgzjDpDELGZTXM5ArKeCQ6UHdNS",
+      "marketName": "Will SOL be above $73.61 at 19:47 UTC?",
+      "strike": 73.61,
       "strikeSource": "coingecko-fallback",
-      "close": 73.24,
+      "close": 73.68,
       "closeSource": "coingecko-fallback",
       "outcome": "yes",
       "result": "PASS",
       "seedUsdc": 10,
       "midState": {
-        "totalYesDistributed": "27214",
-        "totalNoDistributed": "41682"
+        "totalYesDistributed": "36259",
+        "totalNoDistributed": "55555"
       },
       "finalState": {
         "resolved": true,
         "winningSide": 1
       },
-      "claimSignature": "3wgyaDLST61V5KnuHtwDrVZgG1L9bzMEibidbPmQSTi6B2z9FpzWE8D8VjhNiCZEsUZao8HQRZEMZvNpUAkaCdGi",
+      "claimSignature": "4K4f3GKqiJkfGzQ6GtuTmC4LjXDdWK4mFRw42oG3FtREAmW7AddouieRmURpw3yVCU4EJbopMaRB2QecGsi1x895",
       "checks": [
         {
           "name": "create",
-          "signature": "kYANQDs8XngoTEZLJ67agRX9EWQVycrFvBfNCShEqJKWHP2PJeLYMyj9bjwZ6PefcjMDejmidDKnm15cxbFPgjx",
+          "signature": "491NnMChgq5BiK37kEGcDPafuP4MBz52Jy8KYvWuYpn5vebacXCA8vF3RWCnaS5v2AHTXG5YRrRFEr269TjoqQMY",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-yes",
-          "signature": "3Kb4cRMREwfdGB6exgzFL5r86SyrRfYQm2Nd7TCByJqiR6skoYtDBVRYDPi9TiXjiSpHQZGmaYJUqbcsBEZiaNEh",
+          "signature": "e61rYCEzStHnJeh119wrPpA7kD3watqePmkkGKV8hajvatuNQAH9HfZBB9bgQyFQJrFMWBhqYbKwPSLFEnruKkn",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-no",
-          "signature": "8XCK9VncabqoXZju3GpngUSFzm3ZYZDgSxpNghQcJqVP3Sa5NEHPzD6b4QU7iTPU8kwpRwZf2MsRLNmXpAewUTu",
+          "signature": "3m8vGjbHvnKdBxCi2dgtqdQKsx4tUtQaxzrFKgNmMFRRSvPfzqS1c6TdenXM4odVDhfnxhjjyzmSMcnwSbxS3gdZ",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "resolve",
-          "signature": "3dedfC3GLS2DFLAiQ1Sd8wnDjNeZCnoGXEGZtdG1CsWykzHgEgBEkHce8rMrpQpj2escMMLtpea2v21hyYXqq2Dd",
+          "signature": "3zezZ7d2WPwAjqrQg2pDn4vswkYtuuxKZPYGW5sMhnLUTLCXLHJU9mxXx67499fHYRj2qM7B11KiUtQx16E5Ssa5",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "claim",
-          "signature": "3wgyaDLST61V5KnuHtwDrVZgG1L9bzMEibidbPmQSTi6B2z9FpzWE8D8VjhNiCZEsUZao8HQRZEMZvNpUAkaCdGi",
+          "signature": "4K4f3GKqiJkfGzQ6GtuTmC4LjXDdWK4mFRw42oG3FtREAmW7AddouieRmURpw3yVCU4EJbopMaRB2QecGsi1x895",
           "status": "finalized",
           "err": null,
           "ok": true
@@ -388,58 +423,46 @@
       "allSignaturesOk": true
     },
     {
-      "attempt": 14,
-      "evidenceFile": "test-cycle-2026-12-01T16-58-50Z.json",
-      "marketPda": "BvNQV5ExCYcz5bxQ3Er3biDTHHbxAqzLQJ4s4TgMHyE4",
-      "marketName": "Will SOL be above $73.24 at 16:58 UTC?",
-      "strike": 73.24,
-      "strikeSource": "coingecko-fallback",
-      "close": 73.32,
+      "attempt": "sweep",
+      "recovered": true,
+      "marketPda": "EaSmi6wzrvgSrfp3CGHoGLYeBBtY6S3WeKbJKGMHyuLJ",
+      "strike": 73.67,
+      "close": 73.68,
       "closeSource": "coingecko-fallback",
       "outcome": "yes",
-      "result": "PASS",
-      "seedUsdc": 10,
-      "midState": {
-        "totalYesDistributed": "27214",
-        "totalNoDistributed": "41682"
-      },
-      "finalState": {
-        "resolved": true,
-        "winningSide": 1
-      },
-      "claimSignature": "LK3tar6m7t2ke8enEDGLazY4pztWYKFNkLgmzVbhRCDV3NA1kzPKbufn3yDgYE9EVi8bEsntYxEUqPFR74tA4ow",
+      "claimSignature": "5rxPQkFsoTY3rcE5Zaai2RQBxTP4RQdyGvz62CDTmTuduzZ16RAWoxBXeB5gXsN2sbTkdp9FPJCFYXLgsrczd9xV",
       "checks": [
         {
           "name": "create",
-          "signature": "3ngBeydYHgsEJNNkue9ocV89uD68NPGeW4eUFhE1Gev1VVFc2U8asCPwvsQacd3sAyZSA3WDTP95eDuAMUWjWS7g",
+          "signature": "zevWdpRgN8qcUUQtkkb51Hys7ibxiCK1CFVtYVjSyogJdtG5ZeoCoPQeFFCRtX9GffHVEeGPBXP4ppZjHERigoH",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-yes",
-          "signature": "44SoUoiZqWMM86QTekACCWMhybXsQ7fqFuVT7r7SzNgJ6cSnSxaegrgk6Bi7RHfp4bkoDPbj1RqUSjUitwT3eFT9",
+          "signature": "5HzuwU5Xwj8PCmyThF3zhcvmtwD956vfZfUSR7MaFuckAjvoaDjvg4rWh7hwS8ag6AgQPKfuGHtBbnUMGTdyej2a",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "buy-no",
-          "signature": "5qMv2N5JaDSh6HnuZxX9VaVBBKX6on5482ncNAkaYoTF3NgAwnnJp8NA5wdaie4tn5nRom9PfGrwA9eFP5DLCpTS",
+          "signature": "2y87UZUMSAF8CJ3gwxdftHtvXEPjRTmXfqWzpXc3iUc69EyfG63bThQyBSC4Wyr3pa67qRLHFcZvGR9mGbk3SFmo",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "resolve",
-          "signature": "5NbXtrc616bLLEUdMRou4pyMXhzWBiXFFtC9Qww9zfAyvsoSBkDDyc3PqgAEvccRtNHzux4RecgCfnk2cR9UmRaU",
+          "signature": "3yaBoehF6iNzaKG7rNkfddmYFp8RGr2hBEWByMsyNVeLH4nstaCfzhnuB1HD8V5JT2BFJYcnaAnS4AcBaMUSEHSb",
           "status": "finalized",
           "err": null,
           "ok": true
         },
         {
           "name": "claim",
-          "signature": "LK3tar6m7t2ke8enEDGLazY4pztWYKFNkLgmzVbhRCDV3NA1kzPKbufn3yDgYE9EVi8bEsntYxEUqPFR74tA4ow",
+          "signature": "5rxPQkFsoTY3rcE5Zaai2RQBxTP4RQdyGvz62CDTmTuduzZ16RAWoxBXeB5gXsN2sbTkdp9FPJCFYXLgsrczd9xV",
           "status": "finalized",
           "err": null,
           "ok": true
@@ -453,91 +476,46 @@
       "attempt": 1,
       "exitCode": 0,
       "logFile": "batch-attempt-1.log",
-      "at": "2026-12-01T15:18:22.611Z"
+      "at": "2026-12-01T17:59:47.433Z"
     },
     {
       "attempt": 2,
-      "exitCode": 1,
+      "exitCode": 0,
       "logFile": "batch-attempt-2.log",
-      "at": "2026-12-01T15:34:20.532Z"
+      "at": "2026-12-01T18:15:16.243Z"
     },
     {
       "attempt": 3,
-      "exitCode": 1,
+      "exitCode": 0,
       "logFile": "batch-attempt-3.log",
-      "at": "2026-12-01T15:35:50.497Z"
+      "at": "2026-12-01T18:30:42.454Z"
     },
     {
       "attempt": 4,
-      "exitCode": 1,
+      "exitCode": 0,
       "logFile": "batch-attempt-4.log",
-      "at": "2026-12-01T15:36:37.605Z"
+      "at": "2026-12-01T18:46:13.813Z"
     },
     {
       "attempt": 5,
-      "exitCode": 1,
+      "exitCode": 0,
       "logFile": "batch-attempt-5.log",
-      "at": "2026-12-01T15:37:23.951Z"
+      "at": "2026-12-01T19:01:36.303Z"
     },
     {
       "attempt": 6,
-      "exitCode": 1,
+      "exitCode": 0,
       "logFile": "batch-attempt-6.log",
-      "at": "2026-12-01T15:38:09.964Z"
+      "at": "2026-12-01T19:17:00.422Z"
     },
     {
       "attempt": 7,
-      "exitCode": 1,
+      "exitCode": 0,
       "logFile": "batch-attempt-7.log",
-      "at": "2026-12-01T15:38:56.523Z"
-    },
-    {
-      "attempt": 8,
-      "exitCode": 1,
-      "logFile": "batch-attempt-8.log",
-      "at": "2026-12-01T15:39:43.438Z"
-    },
-    {
-      "attempt": 9,
-      "exitCode": 1,
-      "logFile": "batch-attempt-9.log",
-      "at": "2026-12-01T15:40:08.303Z"
-    },
-    {
-      "attempt": 10,
-      "exitCode": 0,
-      "logFile": "batch-attempt-10.log",
-      "at": "2026-12-01T15:57:16.840Z"
-    },
-    {
-      "attempt": 11,
-      "exitCode": 0,
-      "logFile": "batch-attempt-11.log",
-      "at": "2026-12-01T16:12:45.844Z"
-    },
-    {
-      "attempt": 12,
-      "exitCode": 0,
-      "logFile": "batch-attempt-12.log",
-      "at": "2026-12-01T16:28:07.757Z"
-    },
-    {
-      "attempt": 13,
-      "exitCode": 0,
-      "logFile": "batch-attempt-13.log",
-      "at": "2026-12-01T16:43:29.958Z"
-    },
-    {
-      "attempt": 14,
-      "exitCode": 0,
-      "logFile": "batch-attempt-14.log",
-      "at": "2026-12-01T16:58:50.755Z"
+      "at": "2026-12-01T19:47:25.943Z"
     }
   ],
   "completed": 8,
-  "updatedAt": "2026-12-01T16:58:51.056Z",
-  "seedPdas": [
-    "AgTFSt5DkTTfd9pPwpeB8VbBki5e6umyR7aLtEw5ygdh"
-  ],
-  "finishedAt": "2026-12-01T16:58:51.056Z"
+  "updatedAt": "2026-12-01T19:47:44.283Z",
+  "finishedAt": "2026-12-01T19:47:44.283Z"
 }
