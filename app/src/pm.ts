@@ -28,6 +28,10 @@ export interface MarketRecord {
   resolveSignature: string | null;
   resolvedAt?: string;
   claimSignature?: string;
+  trades?: { side: 'yes' | 'no'; amountUsdc: number; signature: string }[];
+  tradeCount?: number;
+  volumeUsdc?: number;
+  feesUsdc?: number;
 }
 
 export function readOnlyClient() {
