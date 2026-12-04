@@ -1087,5 +1087,79 @@
     "tradeCount": 2,
     "volumeUsdc": 7,
     "feesUsdc": 0.14
+  },
+  {
+    "marketId": 246240345942521,
+    "marketPda": "EnrYdqgHQ1cnriBGzFcQbcizpYvTETY3jkpz9WntYTXK",
+    "createSignature": "2LAHEtSzpx8DPwnkEUvwanrJakYTUbmRto3u2G31Vs149YUyyq3ZHhGK887ekpX1mvp6YvgLMJF5TGc1jdzZzRmc",
+    "name": "Will SOL be above $69.59 at 22:19 UTC?",
+    "strike": 69.59,
+    "strikeSource": "coingecko-fallback",
+    "strikePrice": 69.59,
+    "strikePublishTime": 1796335441,
+    "strikeAgeSec": 0,
+    "durationSecs": 900,
+    "seedUsdc": 10,
+    "createdAt": "2026-12-03T22:04:04.028Z",
+    "endTs": 1796336341,
+    "endUtc": "2026-12-03T22:19:01.244Z",
+    "status": "resolved",
+    "outcome": "yes",
+    "resolvePrice": 70.22,
+    "resolveSignature": "L5haT1HYeqxtsWnhLGpvAFyQRFLZWwi7mcMBbkU1gYBNfhkdEuXrjSLs2dRfh4C1LbxKWaVZkURpV5x167XibE4",
+    "resolvedAt": "2026-12-03T22:19:13.625Z",
+    "claimSignature": "593Qad9k4AEYahdWguG9Sn8GcCxy3Ed8rjdDQj93nFR4xpAiveA47KPRqyosaHhsZYtePnZQkRFxmrMnMERKscyw",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "64QaEbxZZf2vyjxR7RhwWLTN58JSvf5aWKpogzk6J9vyBZspRLpog5cbUFLWCFy9y2XPeS7so6HTmFkJCSYcRjA6"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "4DWHkGnN7axFw2GXJvfSiqbmhTzVz9n5fZPwDzYt7mFd2kruR6FSbnLQQ1exaHPMRhveisEtxTn5ifpJSChfguP3"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
+  },
+  {
+    "marketId": 125174337155742,
+    "marketPda": "B26Sq9XaQXpK6uoSMze8E5HHX9c4htpg24DZh1QdEjiA",
+    "createSignature": "3aLc4cEg439deQ8Jbxq8Yhbv3oM5QRsgdhLDE4FcnWjkjXuNeufgtk6CJ9VbuQhKG3nUAkXBXADP2tGBP3Sa9jHH",
+    "name": "Will SOL be above $68.58 at 02:23 UTC?",
+    "strike": 68.58,
+    "strikeSource": "coingecko-fallback",
+    "strikePrice": 68.58,
+    "strikePublishTime": 1796350103,
+    "strikeAgeSec": 0,
+    "durationSecs": 900,
+    "seedUsdc": 10,
+    "createdAt": "2026-12-04T02:08:27.547Z",
+    "endTs": 1796351003,
+    "endUtc": "2026-12-04T02:23:23.756Z",
+    "status": "resolved",
+    "outcome": "yes",
+    "resolvePrice": 68.61,
+    "resolveSignature": "4ov4EztrTKhE8BBNhrvvWamfwyPCe9LRwKx6dtPSMpvnLcYuDZVBsnaSZQxEazYXaxwde8M8KKKttKvVzAzWcysh",
+    "resolvedAt": "2026-12-04T02:23:36.471Z",
+    "claimSignature": "3p31aCHcjNF2iFHtWJfPqTAiZo9WDY4Gpj31GPvMXMqvG7fab1uEiWKPHGnNfiXnXPsk4FTYPGSpZJWMzpEk3YwL",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "5Uq3C3NgasYSPP4rXnBFM5nVCL2ojKrioVPJ58HbvdkMnbwYyGFYHte7FFRuU2wHhoj9bXfou7BrugUqKA55esUa"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "R7cKpLcDWo3XVkgAPjMuBcmVtLgeSkWSKnzZRKRADfVdv32ngVQTenWBG1RaEP7gMXWrNnydkadUerQvdxkfkik"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   }
 ]
