@@ -1308,5 +1308,42 @@
     "tradeCount": 2,
     "volumeUsdc": 7,
     "feesUsdc": 0.14
+  },
+  {
+    "marketId": 166890318272522,
+    "marketPda": "8vxmBGpUzHEekLZhdouGaC7YZurBkbMSPZVeRJcnC3Ss",
+    "createSignature": "5wAkLUA4YmauHWuUQpV65eP9B96MQztThAAPoHaZLeqs1ezPvjzsSFnBNJQAfkGbzKCpezdqG5Q7zs8KtYZVMSiP",
+    "name": "Will SOL be above $55.1 at 02:19 UTC?",
+    "strike": 55.1,
+    "strikeSource": "coingecko-fallback",
+    "strikePrice": 55.1,
+    "strikePublishTime": 1796436279,
+    "strikeAgeSec": 0,
+    "durationSecs": 900,
+    "seedUsdc": 10,
+    "createdAt": "2026-12-05T02:04:41.637Z",
+    "endTs": 1796437179,
+    "endUtc": "2026-12-05T02:19:39.067Z",
+    "status": "resolved",
+    "outcome": "yes",
+    "resolvePrice": 56.36,
+    "resolveSignature": "3zCxzD2drKLjzRXZgTKnLpVEKLMzgjo2AYWUsJfA1AfiEHa6KRYDtEadBZ24DFMUuFCTQabLdeiQsvg5fV5YDGjY",
+    "resolvedAt": "2026-12-05T02:19:50.345Z",
+    "claimSignature": "2mc9XBgMM85NXj8VEv5c5N9Kk8nt23GqLopze7fnZKKdGRcPpghka7mWts7i9hKRQWNvw2dfgbD1B1w3xMkTUTvX",
+    "trades": [
+      {
+        "side": "yes",
+        "amountUsdc": 5,
+        "signature": "5PJ9Zd8925CQ3PYQ7NqnbY3HzEjeNgVQLsS2t5xFp5CGqG3YK1zUSfjX9eWkwWJkf1jupeJus9rmZYN5unrxcL2"
+      },
+      {
+        "side": "no",
+        "amountUsdc": 2,
+        "signature": "gHTp3saeW9JJjye93r4qrdEjSWQrrXcztqgSPvsvVgKiLXVKwvobAeKW9t3XLKkFKYdYZ7wtmNsBJNQHHHd1ZKp"
+      }
+    ],
+    "tradeCount": 2,
+    "volumeUsdc": 7,
+    "feesUsdc": 0.14
   }
 ]
